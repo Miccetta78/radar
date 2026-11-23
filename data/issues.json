@@ -1,5 +1,557 @@
 [
  {
+  "id": "n-2026-11-23",
+  "number": 2,
+  "date": "2026-11-23",
+  "window": "16–22 novembre 2026",
+  "comportamento": {
+   "lettore": "ristorazione",
+   "lente": "luogo",
+   "title": "Consumi fuori casa: meno uscite, più bollicine nel bicchiere",
+   "sottotitolo": "Se gestisci un ristorante, un bar o un'enoteca, questa settimana parla a te. Si esce un po' meno, ma quando si esce si sceglie qualcosa di leggero e da festeggiare.",
+   "paragrafo": "Nei consumi fuori casa gli italiani escono un po' meno ma spendono qualcosa in più: nei primi nove mesi del 2026 le visite calano dello **0,7%**, la spesa sale dell'1% a **58 miliardi di euro** e lo scontrino medio cresce dell'**1,7%**. Nel bicchiere cambia la scelta: gli alcolici scendono del **6,5%**, gli spumanti crescono del **7%**.\n\nÈ una tendenza che dura da mesi e questa settimana i numeri la confermano. Con il carrello della spesa a +2,3% e dopo un'estate calda, la gente esce con più attenzione e vuole che ogni uscita valga: qualcosa di leggero, da condividere, che sappia di festa. Per chi gestisce un ristorante, un bar o un'enoteca la strada è chiara: più bollicine al calice, un aperitivo curato, un conto che si capisce al primo sguardo. Ogni coperto oggi è una scelta del cliente, e va premiata.",
+   "leve": [
+    "valore",
+    "socialita",
+    "salute"
+   ],
+   "settori": [
+    {
+     "key": "vino",
+     "title": "Vino",
+     "cambia": "Fuori casa gli spumanti crescono del 7%, mentre gli alcolici nel complesso calano del 6,5%.",
+     "opportunita": "Allargare le bollicine al calice in carta, a più fasce di prezzo, e proporre il brindisi già all'aperitivo."
+    },
+    {
+     "key": "cibo",
+     "title": "Cibo",
+     "cambia": "Si esce un po' meno (visite −0,7%), ma lo scontrino medio sale dell'1,7%: chi entra spende qualcosa in più.",
+     "opportunita": "Rendere evidente il valore di ogni coperto: piatto, servizio e racconto devono giustificare il conto."
+    },
+    {
+     "key": "olio",
+     "title": "Olio",
+     "cambia": "L'extravergine all'origine vale tra 4,30 e 4,90 €/kg nel terzo trimestre, contro gli 8 € di fine 2025.",
+     "opportunita": "Momento buono per portare in tavola un extravergine italiano di qualità e scriverlo nel menu."
+    },
+    {
+     "key": "turismo",
+     "title": "Turismo del gusto",
+     "cambia": "Il turista del gusto spende 115 € al giorno e quasi uno su due compra direttamente dai produttori.",
+     "opportunita": "Fare del locale una vetrina del territorio: vini e prodotti della zona da assaggiare e da raccontare."
+    },
+    {
+     "key": "generazioni",
+     "title": "Generazioni",
+     "cambia": "In Italia i Millennial sono il 35% di chi beve Brunello, contro il 21% del pubblico del vino.",
+     "opportunita": "Proporre anche i grandi rossi al calice ai 30-45enni, con un racconto semplice e un prezzo chiaro."
+    }
+   ]
+  },
+  "summary": [
+   "Fuori casa gen-set 2026: spesa a 58 mld € (+1%), visite −0,7%, scontrino medio +1,7%; gli spumanti crescono del 7% (Circana).",
+   "Inflazione di ottobre definitiva al 5,5%; carrello della spesa a +2,3% e alimentari freschi a +7,5% (Istat).",
+   "Prima stima OIV: produzione di vino 2026 in Italia a 41,0 mln hl (−7,6%), nel mondo 225 mln hl.",
+   "Brunello di Montalcino: quasi 750 mln € di vendite al consumo stimate nel 2026; in Italia i Millennial sono il 35% dei consumatori (Osservatorio UIV)."
+  ],
+  "highlights": [
+   {
+    "name": "Consumi fuori casa",
+    "value": "58 mld €",
+    "detail": "gen-set 2026 · +1%",
+    "why": "Quanto hanno speso gli italiani fuori casa in nove mesi: cresce.",
+    "source": "Circana via WineNews",
+    "url": "https://winenews.it/it/il-fuori-casa-nei-primi-9-mesi-2026-ha-generato-58-miliardi-di-euro-spumanti-in-crescita-7_608298/"
+   },
+   {
+    "name": "Spumanti fuori casa",
+    "value": "+7%",
+    "detail": "gen-set 2026 · 258 mln atti d'acquisto",
+    "why": "Fuori casa le bollicine crescono, mentre gli alcolici nel complesso calano.",
+    "source": "Circana via WineNews",
+    "url": "https://winenews.it/it/il-fuori-casa-nei-primi-9-mesi-2026-ha-generato-58-miliardi-di-euro-spumanti-in-crescita-7_608298/"
+   },
+   {
+    "name": "Carrello della spesa",
+    "value": "+2,3%",
+    "detail": "ottobre 2026 · su un anno, definitivo",
+    "why": "Prezzi di cibo e prodotti per casa e persona rispetto a un anno fa.",
+    "source": "Istat via Sky TG24",
+    "url": "https://tg24.sky.it/economia/2026/11/17/inflazione-ottobre-2026-istat"
+   },
+   {
+    "name": "Produzione vino Italia",
+    "value": "41,0 mln hl",
+    "detail": "2026, prima stima · −7,6%",
+    "why": "Meno vino prodotto in Italia: il dato più basso dal 2015.",
+    "source": "OIV via I numeri del vino",
+    "url": "https://www.inumeridelvino.it/2026/11/la-produzione-di-vino-nel-mondo-2026-prima-stima-oiv.html"
+   },
+   {
+    "name": "Brunello e Millennial",
+    "value": "35%",
+    "detail": "Italia · 29–44 anni · pubblico vino 21%",
+    "why": "I Millennial pesano sul Brunello più che sul vino in generale.",
+    "source": "Osservatorio UIV via Montalcino News",
+    "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/"
+   }
+  ],
+  "generazioni_box": {
+   "vino": {
+    "title": "Il vino per generazione",
+    "intro": "I giovani si avvicinano al vino, e ci arrivano dal ristorante e dal gusto: tra i 18 e i 24 anni i consumatori di vino sono passati dal 39% al 47% della loro fascia d'età.",
+    "cards": [
+     {
+      "gen": "Gen Z",
+      "take": "Beve meno, ma sceglie con gusto e cura: il vino è parte dell'uscita.",
+      "rows": [
+       {
+        "k": "Il vino è un must fuori casa",
+        "v": "97%",
+        "info": "Quota per cui il vino è un «must» fuori casa. Base non dichiarata."
+       },
+       {
+        "k": "Ristorante luogo preferito",
+        "v": "86%",
+        "info": "Il ristorante indicato come luogo preferito per bere vino fuori casa."
+       },
+       {
+        "k": "Primo motivo di scelta: il gusto",
+        "v": "50%",
+        "info": "Quota che indica «mi piace il gusto» come primo criterio."
+       },
+       {
+        "k": "Comprerebbe vino in lattina",
+        "v": "40%",
+        "info": "Intenzione, non acquisto reale: 4 su 10 lo comprerebbero."
+       },
+       {
+        "k": "Comprerebbe vino in pouch",
+        "v": "17%",
+        "info": "Intenzione di acquisto del vino in busta (pouch)."
+       },
+       {
+        "k": "Legge consigli e recensioni online",
+        "v": "61%",
+        "info": "Quota che si informa su siti e blog quando compra vino online."
+       },
+       {
+        "k": "Vini con più conversione all'acquisto",
+        "v": "Amarone, Barbaresco, Taurasi, Bolgheri, Chianti",
+        "info": "Classifica per tasso di conversione all'acquisto (IWSR); Amarone al 68%."
+       }
+      ]
+     },
+     {
+      "gen": "Millennial",
+      "take": "Il vino è il compagno delle uscite: Prosecco in testa, e ora anche i grandi rossi.",
+      "rows": [
+       {
+        "k": "Il vino è un must fuori casa",
+        "v": "87%",
+        "info": "Quota per cui il vino è un «must» fuori casa. Base non dichiarata."
+       },
+       {
+        "k": "Ristorante luogo preferito",
+        "v": "76%",
+        "info": "Il ristorante indicato come luogo preferito per bere vino fuori casa."
+       },
+       {
+        "k": "Legge consigli e recensioni online",
+        "v": "38%",
+        "info": "Quota che si informa su siti e blog quando compra vino online."
+       },
+       {
+        "k": "Vino preferito",
+        "v": "Prosecco",
+        "info": "Il vino preferito dai Millennial in su."
+       },
+       {
+        "k": "Quota tra chi beve Brunello",
+        "v": "35%",
+        "info": "Italia, 29–44 anni: circa 1,4 milioni; nel pubblico del vino sono il 21%."
+       }
+      ]
+     },
+     {
+      "gen": "Gen X",
+      "take": "Fedele ai classici: il Prosecco è il suo vino preferito.",
+      "rows": [
+       {
+        "k": "Il vino è un must fuori casa",
+        "v": "n.d.",
+        "info": "Dato non pubblicato dalla fonte."
+       },
+       {
+        "k": "Ristorante luogo preferito",
+        "v": "~60%",
+        "info": "Valore unico per Gen X e Boomer insieme."
+       },
+       {
+        "k": "Vino preferito",
+        "v": "Prosecco",
+        "info": "Il vino più amato da Gen X, Boomer e Millennial."
+       }
+      ]
+     },
+     {
+      "gen": "Boomer",
+      "take": "Il vino resta il compagno della tavola: si sceglie per abbinarlo al cibo.",
+      "rows": [
+       {
+        "k": "Il vino è un must fuori casa",
+        "v": "64%",
+        "info": "Quota per cui il vino è un «must» fuori casa. Base non dichiarata."
+       },
+       {
+        "k": "Ristorante luogo preferito",
+        "v": "~60%",
+        "info": "Valore unico per Gen X e Boomer insieme."
+       },
+       {
+        "k": "Primo motivo di scelta: l'abbinamento al cibo",
+        "v": "70%",
+        "info": "Quota per cui il primo motivo è accompagnare il pasto."
+       },
+       {
+        "k": "Comprerebbe vino in lattina",
+        "v": "4%",
+        "info": "Intenzione, non acquisto reale."
+       },
+       {
+        "k": "Comprerebbe vino in pouch",
+        "v": "0%",
+        "info": "Intenzione di acquisto del vino in busta (pouch)."
+       },
+       {
+        "k": "Vino preferito",
+        "v": "Prosecco",
+        "info": "Il vino più amato da Gen X, Boomer e Millennial."
+       }
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "source": "Osservatorio UIV-Vinitaly su base IWSR, Italia, via WineNews, 26/03/2026",
+      "url": "https://winenews.it/it/vinitaly-2026-i-consumatori-di-vino-crescono-grazie-ai-giovani-che-amano-i-rossi-ma-bevono-meno_585935/"
+     },
+     {
+      "source": "Osservatorio UIV per il Consorzio del Brunello, Italia e USA, via I Grandi Vini, 20/11/2026",
+      "url": "https://www.igrandivini.com/news/brunello-montalcino-2026-vendite-millennials/"
+     }
+    ],
+    "updated": "2026-11-23",
+    "note": "Dati Italia, Osservatorio UIV-Vinitaly su elaborazioni IWSR e survey; la fonte non dichiara base e campione delle percentuali. Nella fonte la Gen Z è «under 28» e i Millennial hanno 29–44 anni. Dato Brunello (Osservatorio UIV, 20/11/2026): Millennial definiti 29–44 anni; base e campione non dichiarati."
+   },
+   "ristorante": {
+    "title": "Al ristorante per generazione",
+    "intro": "La Gen Z è il cliente più assiduo del fuori casa. La spesa media per generazione non è pubblicata in modo completo: per i giovani lo scontrino fuori casa è di 18 € contro 10 € di media; FIPE stima lo scontrino medio 2025 a 10,70 € (+3%).",
+    "cards": [
+     {
+      "gen": "Gen Z",
+      "take": "Esce più di tutti e spende di più: il fuori casa è la sua socialità.",
+      "rows": [
+       {
+        "k": "Va al ristorante tradizionale ogni giorno",
+        "v": "13%",
+        "info": "Italia; media europea 5%. Il 17% non ci è mai andato."
+       },
+       {
+        "k": "Usa il delivery ogni giorno",
+        "v": "17%",
+        "info": "Italia; il 29% almeno una volta a settimana."
+       },
+       {
+        "k": "Spesa media alta o molto alta",
+        "v": "41%",
+        "info": "Quota che colloca la sua spesa media in «alta» o «molto alta», Italia."
+       },
+       {
+        "k": "Scontrino fuori casa (giovani)",
+        "v": "18 €",
+        "info": "Contro 10 € di media; la fonte dice «giovani» senza fascia d'età."
+       },
+       {
+        "k": "Quota di spesa nei format di marca",
+        "v": "35%",
+        "info": "Europa, 5 mercati; valore unico Gen Z e Millennial (mercato: 29%)."
+       },
+       {
+        "k": "Visite rispetto al peso in popolazione",
+        "v": "+39%",
+        "info": "Europa, 5 mercati: è il 16% della popolazione ma fa il 39% di visite in più del previsto."
+       }
+      ]
+     },
+     {
+      "gen": "Millennial",
+      "take": "Usa tutti i canali insieme e trasforma il pasto da solo in un momento per sé.",
+      "rows": [
+       {
+        "k": "Frequenta più canali insieme",
+        "v": "sì",
+        "info": "Ristoranti, fast food, pub/café e delivery, abitualmente (Italia)."
+       },
+       {
+        "k": "Spesa quando mangia da solo",
+        "v": "+70%",
+        "info": "Circa il 70% in più rispetto allo stesso pasto in compagnia (Europa)."
+       },
+       {
+        "k": "Quota di spesa nei format di marca",
+        "v": "35%",
+        "info": "Europa, 5 mercati; valore unico Gen Z e Millennial (mercato: 29%)."
+       }
+      ]
+     },
+     {
+      "gen": "Gen X",
+      "take": "Sceglie per l'offerta e la praticità, più che per il prezzo.",
+      "rows": [
+       {
+        "k": "Sceglie il locale per l'offerta",
+        "v": "35%",
+        "info": "Primo criterio di scelta del ristorante (Europa, 5 mercati)."
+       },
+       {
+        "k": "Sceglie per la praticità",
+        "v": "33%",
+        "info": "Secondo criterio di scelta del ristorante."
+       },
+       {
+        "k": "Sceglie per il prezzo",
+        "v": "27%",
+        "info": "Il prezzo arriva solo terzo tra i criteri."
+       },
+       {
+        "k": "Preoccupato per il costo della vita",
+        "v": "69%",
+        "info": "Quota di Gen X che si dichiara preoccupata (Europa, 5 mercati)."
+       },
+       {
+        "k": "Quota di spesa nei format di marca",
+        "v": "24%",
+        "info": "Europa, 5 mercati; mercato totale 29%."
+       }
+      ]
+     },
+     {
+      "gen": "Boomer",
+      "take": "Esce meno e preferisce la tavola tradizionale alle catene e al delivery.",
+      "rows": [
+       {
+        "k": "Spesa media alta o molto alta",
+        "v": "26%",
+        "info": "Quota che colloca la sua spesa media in «alta» o «molto alta», Italia."
+       },
+       {
+        "k": "Preferisce fare a meno del delivery",
+        "v": "oltre la metà",
+        "info": "Oltre la metà dei Boomer preferisce farne a meno, Italia."
+       },
+       {
+        "k": "Quota di spesa nei format di marca",
+        "v": "16%",
+        "info": "Europa, 5 mercati; mercato totale 29%."
+       },
+       {
+        "k": "Visite rispetto al peso in popolazione",
+        "v": "indice 60",
+        "info": "Europa, 5 mercati; 100 = visite in linea con il peso in popolazione (29%)."
+       }
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "source": "Rapporto Ristorazione FIPE–Bain & Company, Italia, 27/05/2026",
+      "url": "https://www.bain.com/it/about-bain/media-center/press-releases/italy/2023222/Ristorazione-gen-z-sul-podio-della-spesa-in-europa-ma-attesa-contrazione-dei-consumi/"
+     },
+     {
+      "source": "Circana, 5 mercati europei (Italia inclusa), via Italian Food News, 09/10/2026",
+      "url": "https://www.italianfoodnews.it/2026/10/09/ristorazione-in-europa-i-giovani-cambiano-le-regole-del-mercato/"
+     },
+     {
+      "source": "FIPE, Rapporto Ristorazione 2026 (dati 2025)",
+      "url": "https://www.fipe.it/wp-content/uploads/2026/04/Sintesi-per-la-stampa.pdf"
+     },
+     {
+      "source": "Osservatorio UIV-Vinitaly, Italia, via WineNews, 26/03/2026",
+      "url": "https://winenews.it/it/vinitaly-2026-i-consumatori-di-vino-crescono-grazie-ai-giovani-che-amano-i-rossi-ma-bevono-meno_585935/"
+     }
+    ],
+    "updated": "2026-11-23",
+    "note": "Italia: FIPE-Bain e UIV-Vinitaly. Europa: Circana su Italia, Spagna, Francia, Germania e Regno Unito. Le fonti non dichiarano campione, periodo dei dati per generazione e anni di nascita."
+   }
+  },
+  "lettura": {
+   "title": "Meno vino, più valore nel bicchiere giusto",
+   "text": "La prima stima OIV porta la produzione italiana di vino 2026 a 41,0 milioni di ettolitri (−7,6%): meno prodotto, più spazio per far valere la qualità. Fuori casa la spesa tiene (+1%) e premia le bollicine (+7%), mentre i grandi rossi come il Brunello trovano nei Millennial un pubblico nuovo. E nei mercati emergenti il vino italiano cresce (+5,9%) anche dove l'import totale cala."
+  },
+  "sections": [
+   {
+    "key": "vino",
+    "title": "Vino",
+    "items": [
+     {
+      "num": "41,0 mln hl",
+      "text": "Prima stima OIV 2026: Italia a 41,0 mln hl (−7,6% sul 2025), il dato più basso dal 2015; nel mondo 225 mln hl (−0,8%).",
+      "why": "Si produce meno vino, in Italia e nel mondo.",
+      "source": "I numeri del vino su stima OIV, 22/11/2026",
+      "url": "https://www.inumeridelvino.it/2026/11/la-produzione-di-vino-nel-mondo-2026-prima-stima-oiv.html"
+     },
+     {
+      "num": "−7%",
+      "text": "La produzione mondiale 2026 (220-230 mln hl) è il 7% sotto la media degli ultimi cinque anni.",
+      "why": "Annata scarsa ovunque, non solo in Italia.",
+      "source": "AGI su stima OIV, 19/11/2026",
+      "url": "https://www.agi.it/economia/news/2026-11-19/vino-produzione-mondiale-calo-consumi-40090571/"
+     },
+     {
+      "num": "+7%",
+      "text": "Fuori casa, gen-set 2026, gli spumanti crescono del 7% (258 mln atti d'acquisto, da 241); gli alcolici nel complesso calano del 6,5%.",
+      "why": "Fuori casa si scelgono più bollicine.",
+      "source": "Circana via WineNews, 20/11/2026",
+      "url": "https://winenews.it/it/il-fuori-casa-nei-primi-9-mesi-2026-ha-generato-58-miliardi-di-euro-spumanti-in-crescita-7_608298/"
+     },
+     {
+      "num": "750 mln €",
+      "text": "Brunello di Montalcino 2026: quasi 750 mln € di vendite al consumo stimate (−2,7%), 9,3 mln di bottiglie a circa 81 € di media; in Italia 74 €.",
+      "why": "Un grande rosso tiene il suo valore anche in un anno difficile.",
+      "source": "Osservatorio UIV via I Grandi Vini, 20/11/2026",
+      "url": "https://www.igrandivini.com/news/brunello-montalcino-2026-vendite-millennials/"
+     }
+    ]
+   },
+   {
+    "key": "cibo",
+    "title": "Cibo e agroalimentare",
+    "items": [
+     {
+      "num": "+2,3%",
+      "text": "Ottobre, dati definitivi: inflazione al 5,5% (da 4,2%), carrello della spesa a +2,3% (da +1,5%), alimentari freschi a +7,5%.",
+      "why": "La spesa costa di più, soprattutto i prodotti freschi.",
+      "source": "Istat via Sky TG24, 17/11/2026",
+      "url": "https://tg24.sky.it/economia/2026/11/17/inflazione-ottobre-2026-istat"
+     },
+     {
+      "num": "58 mld €",
+      "text": "Consumi fuori casa gen-set 2026: 58 mld € di spesa (+1%), 9,5 mld di visite (−0,7%), scontrino medio +1,7%.",
+      "why": "Si esce un po' meno, ma ogni uscita vale di più.",
+      "source": "Circana via WineNews, 20/11/2026",
+      "url": "https://winenews.it/it/il-fuori-casa-nei-primi-9-mesi-2026-ha-generato-58-miliardi-di-euro-spumanti-in-crescita-7_608298/"
+     }
+    ]
+   },
+   {
+    "key": "olio",
+    "title": "Olio d'oliva",
+    "none": "Nessuna novità verificata nella settimana.",
+    "items": [
+     {
+      "num": "4,30–4,90 €/kg",
+      "text": "Ultimo riferimento: nel terzo trimestre 2026 l'extravergine all'origine vale tra 4,30 e 4,90 €/kg, contro circa 8 € di fine 2025.",
+      "why": "L'olio all'origine costa molto meno di un anno fa.",
+      "source": "Osservatorio Certified Origins via Mark Up, 12/11/2026 (fuori finestra)",
+      "url": "https://www.mark-up.it/olio-extravergine-prezzi-in-calo-e-produzione-sotto-pressione/"
+     },
+     {
+      "num": "260.000 t",
+      "text": "Ultimo riferimento: produzione italiana 2026/27 attesa attorno a 260.000 tonnellate, −15% sull'annata precedente.",
+      "why": "Raccolto più piccolo: meno olio italiano disponibile quest'anno.",
+      "source": "Osservatorio Certified Origins via Mark Up, 12/11/2026 (fuori finestra)",
+      "url": "https://www.mark-up.it/olio-extravergine-prezzi-in-calo-e-produzione-sotto-pressione/"
+     }
+    ]
+   },
+   {
+    "key": "turismo",
+    "title": "Turismo del gusto",
+    "abstract": "Sui media la settimana è di Benvenuto Brunello a Montalcino, con cantine e degustazioni piene. Sul mercato contano la spesa giornaliera di chi viaggia per il gusto e l'acquisto diretto dai produttori: il valore resta sul territorio.",
+    "items": [
+     {
+      "num": "115 €",
+      "text": "Chi viaggia per il gusto spende in media 115 € al giorno (estate 2026); oltre 103 mln di presenze l'anno.",
+      "why": "Il turista del gusto spende più della media.",
+      "source": "Isnart-Unioncamere via Italpress, 19/11/2026",
+      "url": "https://www.italpress.com/turismo-enogastronomico-cresce-lattrattivita-dellitalia/"
+     },
+     {
+      "num": "22%",
+      "text": "Il cibo e il vino sono motivo di viaggio per il 22% degli stranieri e il 18% degli italiani.",
+      "why": "Mangiare e bere bene spinge a scegliere l'Italia.",
+      "source": "Isnart-Unioncamere via Italpress, 19/11/2026",
+      "url": "https://www.italpress.com/turismo-enogastronomico-cresce-lattrattivita-dellitalia/"
+     },
+     {
+      "num": "quasi 1 su 2",
+      "text": "Quasi un visitatore del gusto su due compra direttamente dai produttori; circa un terzo del budget shopping va in cibo e vino.",
+      "why": "Chi viaggia per il gusto porta acquisti direttamente in azienda.",
+      "source": "Isnart-Unioncamere via Italpress, 19/11/2026",
+      "url": "https://www.italpress.com/turismo-enogastronomico-cresce-lattrattivita-dellitalia/"
+     },
+     {
+      "num": "116 cantine",
+      "text": "Benvenuto Brunello, 35ª edizione a Montalcino: 116 produttori e mille persone alle degustazioni.",
+      "why": "Gli eventi del vino richiamano pubblico nel territorio.",
+      "source": "Rassegna Turismo DOP Qualivita, 18/11/2026 (fonte secondaria)",
+      "url": "https://www.qualivita.it/news/rassegna-settimanale-turismo-dop-1620-novembre-2026/"
+     }
+    ]
+   },
+   {
+    "key": "export",
+    "title": "Export",
+    "items": [
+     {
+      "num": "+5,9%",
+      "text": "Primo semestre 2026: l'import di vino italiano in 13 mercati emergenti cresce del 5,9% in valore, mentre il loro import totale cala del 3,7%.",
+      "why": "Nei nuovi mercati il vino italiano guadagna spazio.",
+      "source": "Nomisma Wine Monitor via Tenute Agricole 24, 19/11/2026 (fonte secondaria)",
+      "url": "https://www.tenuteagricole24.it/trend-del-vino-in-italia-settimana-dal-16-al-20-novembre-2026/"
+     },
+     {
+      "num": "+15%",
+      "text": "Brunello 2026 (stime): Canada +15%, USA −8% e Germania −8% in valore; Italia −1,2%.",
+      "why": "Il Brunello cresce in Canada e rallenta negli Stati Uniti.",
+      "source": "Osservatorio UIV via I Grandi Vini, 20/11/2026",
+      "url": "https://www.igrandivini.com/news/brunello-montalcino-2026-vendite-millennials/"
+     }
+    ]
+   },
+   {
+    "key": "generazioni",
+    "title": "Generazioni di consumatori",
+    "label": "Dati con fonte",
+    "items": [
+     {
+      "num": "35%",
+      "text": "In Italia i Millennial (29–44 anni) sono il 35% dei consumatori di Brunello, circa 1,4 milioni; nel pubblico del vino sono il 21%.",
+      "why": "I trenta-quarantenni scelgono anche i grandi rossi.",
+      "source": "Osservatorio UIV via Montalcino News, 20/11/2026",
+      "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/"
+     },
+     {
+      "num": "53%",
+      "text": "Negli USA il 53% di chi beve Brunello ha tra 25 e 44 anni, contro il 38% del pubblico dei vini rossi.",
+      "why": "Anche in America il Brunello parla ai più giovani.",
+      "source": "Osservatorio UIV via Montalcino News, 20/11/2026",
+      "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/"
+     },
+     {
+      "num": "47%",
+      "text": "Tra le italiane under 34 che conoscono il Brunello, il 47% lo compra; tra gli uomini della stessa età il 22%.",
+      "why": "Le giovani donne passano più spesso dalla conoscenza all'acquisto.",
+      "source": "Osservatorio UIV via Montalcino News, 20/11/2026",
+      "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/"
+     }
+    ],
+    "interpretation": "I Millennial portano i grandi rossi fuori dal recinto degli intenditori: il Brunello pesa tra loro molto più che nel pubblico medio del vino. La Gen Z resta il cliente più assiduo del fuori casa, mentre Gen X e Boomer scelgono per offerta e tradizione: chi serve vino ha davanti pubblici diversi, tutti raggiungibili con proposte chiare."
+   }
+  ]
+ },
+ {
   "id": "n-2026-11-16",
   "number": 1,
   "date": "2026-11-16",
