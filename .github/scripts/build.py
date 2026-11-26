@@ -154,6 +154,7 @@ def page(title, desc, url, prefix, body, nav_current, extra_ld=None, og_type="we
 <link rel="icon" href="{ICON}">
 {head(title, desc, url, p, og_type, extra_ld)}
 <link rel="stylesheet" href="{p}assets/style.css">
+<link rel="stylesheet" href="{p}assets/radar2.css">
 </head>
 <body class="v-b">
 <header class="top"><div class="wrap">
@@ -166,7 +167,7 @@ def page(title, desc, url, prefix, body, nav_current, extra_ld=None, og_type="we
 <footer><div class="wrap">
   <div><a class="brand" href="{p}index.html">Radar<span style="color:var(--accent)">.</span> Vino Cibo Olio</a>
   <p>Settimanale indipendente a cura di Emiliano De Venuti. Fonti pubbliche: istituti di statistica, associazioni, osservatori e stampa di settore. Dove la fonte è secondaria è indicato. I dati provvisori possono essere rivisti.</p></div>
-  <div><div class="lab" style="color:#9a9a96">Esplora</div><p><a href="{p}index.html">Ultimo numero</a><br><a href="{p}il-comportamento.html">Il Comportamento</a><br><a href="{p}letture/index.html">Letture</a><br><a href="{p}index.html#archivio">Archivio</a><br><a href="{p}chi-sono.html">Chi sono</a></p></div>
+  <div><div class="lab" style="color:#9a9a96">Esplora</div><p><a href="{p}index.html">Questa settimana</a><br><a href="{p}osservatorio-generazioni.html">Osservatorio generazioni</a><br><a href="{p}il-comportamento.html">Il Comportamento</a><br><a href="{p}letture/index.html">Letture</a><br><a href="{p}index.html#archivio">Archivio</a><br><a href="{p}chi-sono.html">Chi sono</a></p></div>
   <div><div class="lab" style="color:#9a9a96">Legal</div><p><a href="{p}privacy.html">Privacy</a><br>emilianodevenuti.it © {datetime_year()}</p></div>
 </div></footer>
 <div class="bar"><div class="wrap"><span><b>Ogni lunedì</b> <span class="opt">· {e(bar)}</span></span><a href="{p}index.html#archivio">Archivio →</a></div></div>
@@ -180,9 +181,9 @@ _YEAR = ["2026"]
 
 
 def nav_links(p, cur_key=""):
-    items = [("home", "index.html", "Ultimo numero", ""), ("comp", "il-comportamento.html", "Il Comportamento", ""),
-             ("letture", "letture/index.html", "Letture", ""), ("arch", "index.html#archivio", "Archivio", "opt"),
-             ("chi", "chi-sono.html", "Chi sono", "opt")]
+    items = [("home", "index.html", "Questa settimana", ""), ("gen", "osservatorio-generazioni.html", "Generazioni", ""),
+             ("comp", "il-comportamento.html", "Il Comportamento", ""), ("letture", "letture/index.html", "Letture", "opt"),
+             ("arch", "index.html#archivio", "Archivio", "opt"), ("chi", "chi-sono.html", "Chi sono", "opt")]
     out = []
     for k, href, lbl, cls in items:
         a = ' aria-current="page"' if k == cur_key else ""
@@ -470,6 +471,224 @@ def fix_nav(path):
         write(path, s2)
 
 
+# ---------------------------------------------------------------------------
+# Nuova home (26/11/2026): lettura in grande + 3 numeri da raccontare,
+# il consiglio (etichetta della settimana), gli 8 segnali, accessi.
+# Pagina Osservatorio generazioni. Solo se il numero contiene "segnali" /
+# "osservatorio": i numeri vecchi restano con il layout precedente.
+# ---------------------------------------------------------------------------
+SEG_COL = {"vino": "var(--c-vino)", "export": "var(--c-export)", "fuoricasa": "var(--c-cibo)", "trend": "var(--wine)",
+           "spesa": "var(--red)", "cibo": "var(--c-cibo)", "olio": "var(--c-olio)", "turismo": "var(--c-turismo)",
+           "generazioni": "var(--c-generazioni)"}
+TREND = {"su": ("up", "↑ sale"), "giu": ("dn", "↓ scende"), "stabile": ("eq", "→ stabile")}
+TIPO_VINO = {"bollicina": "Bollicina", "bianco": "Bianco", "rosso": "Rosso"}
+
+RADAR2_CSS = """/* Radar · home e Osservatorio (generato da build.py) */
+.r2-kick{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.r2-top{padding:40px 0 0}
+.r2-big{background:var(--red);color:#fff;border-radius:6px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(24px,4vw,56px);margin-top:14px}
+.r2-big .r2-kick{color:rgba(255,255,255,.85)}
+.r2-big h1{font-family:var(--f-brand);font-weight:800;font-size:clamp(32px,4.6vw,58px);line-height:1;letter-spacing:-.03em;margin:14px 0 18px;color:#fff}
+.r2-big p{font-size:18px;line-height:1.55;margin:0 0 16px;max-width:56ch}
+.r2-big .r2-sig{font-size:14px;opacity:.9}.r2-big .r2-sig b{font-weight:700}
+.r2-more{display:inline-block;margin-top:18px;background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:10px 18px;border-radius:999px}
+.r2-k3{display:grid;gap:12px;align-content:start}
+.r2-k3 .r2-kk{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.r2-k3>.r2-ki{border-top:2px solid rgba(255,255,255,.55);padding-top:10px}
+.r2-k3 .r2-tg{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-bottom:4px}
+.r2-k3 .r2-n{font-family:var(--f-brand);font-weight:800;font-size:clamp(34px,4vw,48px);line-height:1;letter-spacing:-.02em}
+.r2-k3 .r2-l{font-size:14px;line-height:1.35;margin-top:6px;opacity:.95}
+.r2-k3 .r2-sr{font-size:11px;opacity:.8;margin-top:4px}.r2-k3 .r2-sr a{color:#fff}
+.r2-wine{margin-top:20px;border:1px solid var(--line);border-radius:6px;padding:clamp(22px,3.5vw,40px);background:#fff}
+.r2-pill{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:#fff;border-radius:999px;padding:5px 11px;margin-left:8px;vertical-align:1px}
+.r2-wine h2{font-family:var(--f-brand);font-weight:800;font-size:clamp(26px,3.2vw,40px);line-height:1.05;letter-spacing:-.02em;margin:14px 0 4px}
+.r2-wine .r2-pr{font-size:14px;font-weight:600;color:var(--wine);letter-spacing:.02em;margin-bottom:16px}
+.r2-wine p{font-size:18px;line-height:1.6;margin:0 0 14px;max-width:68ch}
+.r2-wine p.r2-em{font-family:var(--f-brand);font-weight:700;font-size:21px;line-height:1.35}
+.r2-wine .r2-sig{font-size:14px;color:var(--muted)}.r2-wine .r2-sig b{color:var(--ink)}
+.r2-wine .r2-prem{font-size:13px;color:var(--muted);margin-top:12px}.r2-wine .r2-prem a{color:inherit}
+.r2-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:56px 0 16px;flex-wrap:wrap}
+.r2-h h2{font-family:var(--f-brand);font-weight:800;font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;line-height:1.08;margin:6px 0 0}
+.r2-leg{font-size:13px;color:var(--muted)}
+.r2-g8{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.r2-t{border:1px solid var(--line);border-top:5px solid var(--c);border-radius:6px;padding:18px 18px 16px;display:flex;flex-direction:column;background:#fff;min-height:270px}
+.r2-t .r2-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;line-height:1.3;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.r2-tr{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:none;border-radius:999px;padding:3px 9px;color:#fff;background:#6b6b68;white-space:nowrap}
+.r2-tr.up{background:#00a85a}.r2-tr.dn{background:#a72a35}
+.r2-t .r2-n{font-family:var(--f-brand);font-weight:800;font-size:clamp(30px,3vw,40px);line-height:1;letter-spacing:-.02em;margin:16px 0 4px;overflow-wrap:anywhere}
+.r2-t .r2-u{font-size:13px;color:var(--muted);line-height:1.35}
+.r2-t h3{font-family:var(--f-brand);font-weight:800;font-size:19px;line-height:1.15;letter-spacing:-.01em;margin:14px 0 8px}
+.r2-t p{font-size:15px;line-height:1.45;margin:0;color:#3a3a37}
+.r2-t .r2-ft{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted)}
+.r2-t .r2-ft a{color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap}
+.r2-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:40px 0 8px}
+.r2-strip>a{display:block;border:1px solid var(--line);border-radius:6px;padding:18px;text-decoration:none;color:var(--ink)}
+.r2-strip b{display:block;font-family:var(--f-brand);font-size:18px;margin-bottom:4px}
+.r2-strip span{font-size:14px;color:var(--muted)}
+.r2-oh{padding:44px 0 8px}.r2-oh h1{font-family:var(--f-brand);font-weight:800;font-size:clamp(40px,6vw,72px);line-height:.98;letter-spacing:-.035em;margin:12px 0 14px}
+.r2-oh p{font-size:19px;max-width:60ch;margin:0;color:#3a3a37}
+.r2-os{margin-top:56px}.r2-os h2{font-family:var(--f-brand);font-weight:800;font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;line-height:1.08;margin:6px 0 10px}
+.r2-sub{color:var(--muted);font-size:15px;margin:0 0 18px;max-width:70ch}
+.r2-wow{background:var(--red);color:#fff;border-radius:6px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,56px);margin-top:14px}
+.r2-wow .r2-kick{color:rgba(255,255,255,.85)}.r2-wow h2{color:#fff;font-family:var(--f-brand);font-weight:800;font-size:clamp(30px,4vw,50px);line-height:1;letter-spacing:-.02em;margin:12px 0 16px}
+.r2-wow p{font-size:17px;line-height:1.55;margin:0 0 12px}.r2-wow .r2-src{font-size:12px;opacity:.85}.r2-wow .r2-src a{color:#fff}
+.r2-bars{display:grid;gap:14px;align-content:center}
+.r2-bar{display:grid;grid-template-columns:96px 1fr 64px;align-items:center;gap:12px;font-size:14px;font-weight:600}
+.r2-bar .r2-trk{height:30px;background:rgba(255,255,255,.22);border-radius:4px;overflow:hidden}
+.r2-bar .r2-fi{height:100%;background:#fff;border-radius:4px}.r2-bar.hl .r2-fi{background:#1d1d1b}
+.r2-bar b{font-family:var(--f-brand);font-size:24px;font-weight:800;text-align:right}
+.r2-ids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.r2-id{border:1px solid var(--line);border-top:5px solid var(--c);border-radius:6px;padding:18px;display:flex;flex-direction:column}
+.r2-id h3{font-family:var(--f-brand);font-weight:800;font-size:26px;letter-spacing:-.02em;margin:0;text-transform:none}
+.r2-id .r2-yr{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:4px 0 12px}
+.r2-id .r2-tk{font-size:15px;line-height:1.4;font-weight:600;margin:0 0 12px;min-height:3.9em}
+.r2-id dl{margin:0;border-top:1px solid var(--line)}
+.r2-id .r2-r{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px;line-height:1.3}
+.r2-id .r2-r dt{color:#3a3a37}.r2-id .r2-r dd{margin:0;font-family:var(--f-brand);font-weight:800;font-size:17px;white-space:nowrap}
+.r2-id .r2-r dd.nd{color:#b0b0ab;font-family:var(--f);font-weight:500;font-size:13px}
+.r2-id .r2-sg{margin-top:auto;padding-top:14px}.r2-id .r2-sg span{display:block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.r2-id .r2-sg p{margin:0;font-size:14px;line-height:1.4}
+.r2-vs{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:14px}
+.r2-vs .r2-c{border:1px solid var(--line);border-radius:6px;padding:22px}
+.r2-vs .r2-g{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.r2-vs .r2-c .r2-n{font-family:var(--f-brand);font-weight:800;font-size:clamp(40px,5vw,60px);line-height:1;letter-spacing:-.03em;margin:10px 0 6px}
+.r2-vs .r2-c p{margin:0;font-size:14px;color:#3a3a37}
+.r2-vs .r2-rd{background:var(--grey);border-radius:6px;padding:22px}.r2-vs .r2-rd h3{font-family:var(--f-brand);font-weight:800;font-size:20px;margin:0 0 8px}.r2-vs .r2-rd p{margin:0;font-size:15px;line-height:1.5}
+.r2-tm{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.r2-tm .r2-x{border:1px solid var(--line);border-radius:6px;padding:18px}
+.r2-tm .r2-x.on{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.r2-tm .r2-st{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.r2-tm .on .r2-st{color:var(--red)}
+.r2-tm h3{font-family:var(--f-brand);font-weight:800;font-size:19px;margin:8px 0;line-height:1.15}
+.r2-tm .r2-n{font-family:var(--f-brand);font-weight:800;font-size:30px;line-height:1;letter-spacing:-.02em}
+.r2-tm p{margin:6px 0 0;font-size:14px;color:#3a3a37;line-height:1.4}
+.r2-meth{margin:56px 0;font-size:13px;color:var(--muted);line-height:1.55;border-top:1px solid var(--line);padding-top:18px}
+.r2-meth ul{padding-left:18px;margin:8px 0}.r2-meth a{color:inherit}
+@media (max-width:980px){.r2-g8,.r2-ids{grid-template-columns:repeat(2,minmax(0,1fr))}.r2-big,.r2-wow{grid-template-columns:1fr}.r2-k3{grid-template-columns:repeat(3,1fr)}.r2-k3 .r2-kk{grid-column:1/-1}.r2-tm{grid-template-columns:repeat(2,1fr)}.r2-vs{grid-template-columns:1fr 1fr}.r2-vs .r2-rd{grid-column:1/-1}}
+@media (max-width:620px){.r2-g8,.r2-ids,.r2-tm,.r2-vs,.r2-strip,.r2-k3{grid-template-columns:1fr}.r2-t,.r2-id .r2-tk{min-height:0}.r2-k3 .r2-n{font-size:34px}.r2-bar{grid-template-columns:84px 1fr 56px}}
+"""
+
+
+def _src(fonte, url):
+    if url:
+        return f'<a href="{e(url)}" target="_blank" rel="noopener">{e(fonte)}</a>'
+    return e(fonte)
+
+
+def etichetta_html(it, show_premi=False):
+    w = it.get("etichetta")
+    if not w:
+        return ""
+    tipo = TIPO_VINO.get(w.get("tipo", ""), "")
+    pr = " · ".join(x for x in [w.get("produttore"), w.get("zona"), tipo] if x)
+    paras = "".join(f"<p>{e(t)}</p>" for t in (w.get("testo") or []))
+    prem = ""
+    if show_premi and w.get("premi"):
+        prem = '<div class="r2-prem">Scelto tra i vini premiati dalle guide: ' + " · ".join(
+            _src(f'{x.get("guida")}: {x.get("premio")}', x.get("url")) for x in w["premi"]) + "</div>"
+    return (f'<section class="r2-wine"><div class="r2-kick">Il mio consiglio · L\'etichetta della settimana<span class="r2-pill">In trend</span></div>'
+            f'<h2>{e(w.get("nome"))}</h2><div class="r2-pr">{e(pr)}</div>'
+            + (f'<p class="r2-em">{e(w["frase"])}</p>' if w.get("frase") else "")
+            + paras + f'<div class="r2-sig">Il consiglio di <b>{AUTHOR}</b></div>{prem}</section>')
+
+
+def render_home(it, issues):
+    c = it.get("comportamento") or {}
+    pid = f'numeri/{it["id"]}.html'
+    h = ['<div class="wrap"><section class="r2-top">'
+         f'<div class="r2-kick">N. {e(it["number"])} · {e(fmt(it["date"]))} · settimana {e(it["window"])} · ogni lunedì</div>']
+    breve = it.get("lettura_breve") or [c.get("sottotitolo") or ""]
+    k3 = ""
+    if it.get("numeri_racconto"):
+        k3 = '<div class="r2-k3"><div class="r2-kk">I numeri da raccontare</div>' + "".join(
+            f'<div class="r2-ki"><div class="r2-tg">{e(x.get("tema"))}</div><div class="r2-n">{e(x.get("num"))}</div>'
+            f'<div class="r2-l">{e(x.get("testo"))}</div><div class="r2-sr">{_src(x.get("fonte"), x.get("url"))}</div></div>'
+            for x in it["numeri_racconto"][:3]) + "</div>"
+    h.append(f'<div class="r2-big"><div><div class="r2-kick">La lettura della settimana · Il Comportamento</div>'
+             f'<h1>{e(c.get("title") or "")}</h1>' + "".join(f"<p>{e(t)}</p>" for t in breve if t)
+             + f'<div class="r2-sig">di <b>{AUTHOR}</b></div><a class="r2-more" href="{pid}#comportamento">Leggi tutta la lettura →</a></div>{k3}</div>')
+    h.append(etichetta_html(it))
+    h.append('<div class="r2-h"><div><div class="r2-kick">Gli 8 segnali</div><h2>Il mercato in un colpo d\'occhio</h2></div>'
+             '<div class="r2-leg">Un numero, una lettura, una fonte. Tocca per approfondire.</div></div><section class="r2-g8">')
+    for x in it.get("segnali", [])[:8]:
+        cls, lbl = TREND.get(x.get("trend"), ("eq", "→ stabile"))
+        col = SEG_COL.get(x.get("key"), "var(--ink)")
+        sec = x.get("sezione")
+        more = f'<a href="{pid}#s-{e(sec)}">Approfondisci →</a>' if sec else f'<a href="{pid}#prove">Approfondisci →</a>'
+        h.append(f'<article class="r2-t" style="--c:{col}"><div class="r2-hd">{e(x.get("label"))}<span class="r2-tr {cls}">{lbl}</span></div>'
+                 f'<div class="r2-n">{e(x.get("num"))}</div><div class="r2-u">{e(x.get("sotto"))}</div>'
+                 f'<h3>{e(x.get("titolo"))}</h3><p>{e(x.get("frase"))}</p>'
+                 f'<div class="r2-ft"><span>{_src(x.get("fonte"), x.get("url"))}</span>{more}</div></article>')
+    h.append("</section>")
+    n_dati = sum(len(s.get("items") or []) for s in it.get("sections", []))
+    h.append(f'<section class="r2-strip"><a href="{pid}#prove"><b>Le prove →</b><span>Tutti i {n_dati} dati della settimana, con fonte, periodo e link.</span></a>'
+             '<a href="osservatorio-generazioni.html"><b>Osservatorio generazioni →</b><span>Gen Z, Millennial, Gen X e Boomer a tavola: solo dati italiani, aggiornato ogni lunedì.</span></a>'
+             '<a href="il-comportamento.html"><b>Il Comportamento →</b><span>Come leggo i numeri: le 5 leve che spiegano come cambia chi compra.</span></a></section>')
+    h.append("</section></div>")
+    h.append('<div class="wrap"><section class="arch" id="archivio"><h2>Archivio</h2><ol>')
+    for x in issues:
+        xt = (x.get("comportamento") or {}).get("title") or x["window"]
+        h.append(f'<li><a href="numeri/{e(x["id"])}.html"><span class="t">N. {e(x["number"])} · {e(fmt(x["date"]))}</span><span class="w">{e(xt)}</span></a></li>')
+    h.append("</ol></section></div>")
+    return "\n".join(h)
+
+
+def issue_body(it, issues, prefix):
+    body = render_issue(it, issues, prefix)
+    w = etichetta_html(it, show_premi=True)
+    if w:
+        anchor = '<div class="wrap"><section class="proofs" id="prove">'
+        body = body.replace(anchor, f'<div class="wrap">{w}</div>\n' + anchor, 1)
+    return body
+
+
+def build_osservatorio(issues):
+    it = next((x for x in issues if x.get("osservatorio")), None)
+    if not it:
+        return None
+    o = it["osservatorio"]
+    year = int(it["date"][:4])
+    bar = f"N. {issues[0]['number']} · {issues[0]['window']}"
+    h = [f'<div class="wrap"><section class="r2-oh"><div class="r2-kick">Osservatorio · aggiornato al {e(fmt(o.get("aggiornato") or it["date"]))}</div>'
+         f'<h1>{e(o.get("titolo") or "Le generazioni a tavola")}</h1><p>{e(o.get("sottotitolo") or "")}</p></section>']
+    s = o.get("sorpresa")
+    if s:
+        mx = max([float(b.get("v") or 0) for b in s.get("barre", [])] or [1]) or 1
+        bars = "".join(f'<div class="r2-bar{" hl" if i == 0 else ""}"><span>{e(b.get("gen"))}</span><div class="r2-trk"><div class="r2-fi" style="width:{round(float(b.get("v") or 0) / mx * 100)}%"></div></div><b>{e(b.get("label"))}</b></div>'
+                       for i, b in enumerate(sorted(s.get("barre", []), key=lambda b: -float(b.get("v") or 0))))
+        h.append(f'<section class="r2-wow"><div><div class="r2-kick">Il dato che sorprende</div><h2>{e(s.get("titolo"))}</h2>'
+                 + "".join(f"<p>{e(t)}</p>" for t in s.get("testo", []))
+                 + f'<div class="r2-src">{e(s.get("misura", ""))} · {_src(s.get("fonte"), s.get("url"))}</div></div><div class="r2-bars">{bars}</div></section>')
+    if o.get("carte"):
+        cols = {"Gen Z": "var(--c-generazioni)", "Millennial": "var(--wine)", "Gen X": "var(--c-turismo)", "Boomer": "var(--c-olio)"}
+        h.append('<section class="r2-os"><div class="r2-kick">Carta d\'identità</div><h2>Quattro generazioni, gli stessi indicatori</h2>'
+                 '<p class="r2-sub">Sempre gli stessi indicatori, per confrontare a colpo d\'occhio. Dove la fonte non pubblica il dato scriviamo n.d.: non lo stimiamo.</p><div class="r2-ids">')
+        for cd in o["carte"]:
+            g = cd.get("gen")
+            rows = "".join(f'<div class="r2-r"><dt>{e(r.get("k"))}</dt><dd{" class=nd" if r.get("v") == "n.d." else ""}>{e(r.get("v"))}</dd></div>' for r in cd.get("righe", []))
+            h.append(f'<article class="r2-id" style="--c:{cols.get(g, "var(--ink)")}"><h3>{e(g)}</h3><div class="r2-yr">{e(gen_years(g, year))}</div>'
+                     f'<p class="r2-tk">{e(cd.get("take"))}</p><dl>{rows}</dl>'
+                     + (f'<div class="r2-sg"><span>Il suo segno</span><p>{e(cd["segno"])}</p></div>' if cd.get("segno") else "") + "</article>")
+        h.append("</div></section>")
+    v = o.get("confronto")
+    if v:
+        cols = {"Gen Z": "var(--c-generazioni)", "Millennial": "var(--wine)", "Gen X": "var(--c-turismo)", "Boomer": "var(--c-olio)"}
+        cc = "".join(f'<div class="r2-c" style="--c:{cols.get(x.get("gen"), "var(--ink)")}"><div class="r2-g">{e(x.get("gen"))}</div><div class="r2-n">{e(x.get("num"))}</div><p>{e(x.get("testo"))}</p></div>' for x in v.get("lati", [])[:2])
+        h.append(f'<section class="r2-os"><div class="r2-kick">Generazioni a confronto · {e(v.get("tema"))}</div><h2>{e(v.get("titolo"))}</h2>'
+                 f'<div class="r2-vs">{cc}<div class="r2-rd"><h3>La lettura</h3><p>{e(v.get("lettura"))}</p></div></div>'
+                 f'<p class="r2-sub" style="margin-top:10px">{_src(v.get("fonte"), v.get("url"))}</p></section>')
+    if o.get("temi"):
+        tm = "".join(f'<div class="r2-x{" on" if x.get("attivo") else ""}"><div class="r2-st">{e(x.get("stato"))}</div><h3>{e(x.get("titolo"))}</h3><div class="r2-n">{e(x.get("num"))}</div><p>{e(x.get("testo"))}</p></div>' for x in o["temi"])
+        h.append('<section class="r2-os"><div class="r2-kick">Tema del mese</div><h2>Un tema al mese, un numero per capirlo</h2>'
+                 f'<p class="r2-sub">Ogni mese un approfondimento. Ogni lunedì, nel numero del Radar, l\'aggiornamento.</p><div class="r2-tm">{tm}</div></section>')
+    fonti = "".join(f"<li>{_src(f.get('source'), f.get('url'))}</li>" for f in o.get("fonti", []))
+    h.append(f'<section class="r2-meth"><b>Metodo e fonti.</b> {e(o.get("metodo", ""))} {e(GEN_NOTE)}<ul>{fonti}</ul></section></div>')
+    ttl = "Osservatorio generazioni — Gen Z, Millennial, Gen X e Boomer a tavola in Italia · Radar"
+    dsc = clip(o.get("sottotitolo") or "Come mangiano, bevono ed escono le generazioni in Italia: dati con fonte, aggiornati ogni lunedì.")
+    write("osservatorio-generazioni.html", page(ttl, dsc, SITE + "/osservatorio-generazioni.html", "", "\n".join(h), "gen", None, "website", bar))
+    return o.get("aggiornato") or it["date"]
+
+
 def main():
     issues = json.load(open(os.path.join(ROOT, "data", "issues.json"), encoding="utf-8"))
     issues.sort(key=lambda i: (i.get("date", ""), i.get("number", 0)), reverse=True)
@@ -480,20 +699,22 @@ def main():
         url = f"{SITE}/numeri/{it['id']}.html"
         title = issue_title(it)
         desc = issue_desc(it)
-        body = render_issue(it, issues, "../")
+        body = issue_body(it, issues, "../")
         write(f"numeri/{it['id']}.html",
               page(title + " — Radar", desc, url, "../", body, False, article_ld(it, url, title, desc), "article",
                    f"N. {it['number']} · {it['window']}"))
 
     if issues:
         it = issues[0]
-        body = render_issue(it, issues, "")
+        body = render_home(it, issues) if it.get("segnali") else render_issue(it, issues, "")
         title = "Il Comportamento · Radar Vino Cibo Olio — come cambiano i consumi di vino, cibo e olio, ogni lunedì"
         write("index.html", page(title, DESC_SITE, SITE + "/", "", body, True,
                                  article_ld(it, f"{SITE}/numeri/{it['id']}.html", issue_title(it), issue_desc(it)),
                                  "website", f"N. {it['number']} · {it['window']}"))
 
     letture = build_static_pages(issues)
+    write("assets/radar2.css", RADAR2_CSS)
+    has_oss = build_osservatorio(issues)
     for pth in ("chi-sono.html", "privacy.html", "404.html"):
         fix_nav(pth)
     inject_head("chi-sono.html", "Chi sono — Emiliano De Venuti · Radar Vino Cibo Olio",
@@ -505,6 +726,8 @@ def main():
 
     urls = [(SITE + "/", issues[0]["date"] if issues else None, "1.0")]
     urls += [(f"{SITE}/numeri/{x['id']}.html", x["date"], "0.8") for x in issues]
+    if has_oss:
+        urls.append((SITE + "/osservatorio-generazioni.html", has_oss, "0.9"))
     urls += [(SITE + "/il-comportamento.html", None, "0.9"), (SITE + "/letture/index.html", letture[0]["date"] if letture else None, "0.7")]
     urls += [(f"{SITE}/letture/{x['slug']}.html", x["date"], "0.8") for x in letture]
     urls += [(SITE + "/chi-sono.html", None, "0.5"), (SITE + "/privacy.html", None, "0.2")]
