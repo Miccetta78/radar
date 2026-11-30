@@ -1,5 +1,931 @@
 [
  {
+  "id": "n-2026-11-30",
+  "number": 3,
+  "date": "2026-11-30",
+  "window": "23–29 novembre 2026",
+  "comportamento": {
+   "lettore": "distribuzione",
+   "lente": "occasione",
+   "title": "Vino al supermercato: si compra meno, si brinda meglio",
+   "sottotitolo": "Se distribuisci, vendi o compri vino e cibo per gli scaffali, questa settimana parla a te. Si compra meno per tutti i giorni e meglio per le occasioni che contano.",
+   "paragrafo": "Nelle vendite di vino al supermercato le occasioni pesano più dell'abitudine: nei primi nove mesi del 2026 la grande distribuzione vende vino per **2,1 miliardi di euro** (**−1,5%** a valore), ma il Metodo Classico italiano cresce del **14%** a volume e gli aperitivi alcolici del **4,1%**. Fuori casa, nel terzo trimestre, la cena vale il **50%** delle consumazioni di vino.\n\nÈ una tendenza lunga, che i dati di questa settimana confermano: si beve meno ogni giorno e si sceglie meglio quando c'è un motivo, dall'aperitivo con gli amici al brindisi delle feste. La spesa è più attenta, ma per la qualità la gente è pronta a spendere: a Natale lo dice il 61% di chi porta il pesce in tavola. Per chi distribuisce e riempie gli scaffali la mossa è chiara: più spazio alle bollicine di qualità, proposte pensate per l'aperitivo e per la cena, e un racconto semplice dell'occasione giusta.",
+   "leve": [
+    "valore",
+    "socialita"
+   ],
+   "settori": [
+    {
+     "key": "vino",
+     "title": "Vino",
+     "cambia": "In GDO il vino cala dell'1,5% a valore, ma il Metodo Classico cresce del 14% a volume.",
+     "opportunita": "Dare più spazio alle bollicine di qualità e costruire assortimenti per le feste a più fasce di prezzo."
+    },
+    {
+     "key": "cibo",
+     "title": "Cibo",
+     "cambia": "A Natale il 61% di chi porta il pesce in tavola è disposto a spendere di più per la qualità.",
+     "opportunita": "Mettere in evidenza qualità e origine, in banco e a scaffale: è lì che guarda il cliente delle feste."
+    },
+    {
+     "key": "olio",
+     "title": "Olio",
+     "cambia": "L'extravergine all'origine vale 4,51 €/kg a novembre; a ottobre era il 47,6% sotto un anno prima.",
+     "opportunita": "Listini più accessibili sull'extravergine italiano e spazio nelle confezioni regalo delle feste."
+    },
+    {
+     "key": "turismo",
+     "title": "Turismo del gusto",
+     "cambia": "Gli enoturisti in Italia sono 13,4 milioni nel 2025 (+8,5%) e il settore vale 2,7 miliardi di euro.",
+     "opportunita": "Portare a scaffale i vini dei territori più visitati, con il racconto della cantina ben visibile."
+    },
+    {
+     "key": "generazioni",
+     "title": "Generazioni",
+     "cambia": "Per i regali di Natale i Millennial mettono in conto fino a 388 €, la Gen Z fino a 308 €.",
+     "opportunita": "Cofanetti e bottiglie regalo a più fasce di prezzo: i 30-45enni sono i più propensi a spendere."
+    }
+   ]
+  },
+  "lettura_breve": [
+   "Al supermercato il vino si compra un po' meno, ma le bollicine di qualità e gli aperitivi crescono, e fuori casa il vino si concentra sulla cena. Non è una frenata: si beve meno ogni giorno e meglio quando c'è un'occasione da festeggiare.",
+   "Per chi distribuisce e riempie gli scaffali, le feste sono il momento giusto: assortimenti pensati per il brindisi e per la cena, a più fasce di prezzo, e un racconto semplice che aiuti a scegliere."
+  ],
+  "numeri_racconto": [
+   {
+    "tema": "Vino al ristorante",
+    "num": "25–30 €",
+    "testo": "il prezzo indicativo in carta di una bottiglia che il ristorante paga 10 €.",
+    "fonte": "FIVI · 27/11",
+    "url": "https://www.tenuteagricole24.it/trend-del-vino-in-italia-settimana-dal-23-al-27-novembre-2026/"
+   },
+   {
+    "tema": "Turismo del gusto",
+    "num": "2,7 mld €",
+    "testo": "quanto vale l'enoturismo in Italia: 13,4 milioni di visitatori nel 2025.",
+    "fonte": "Monitor Deloitte · 24/11",
+    "url": "https://www.imprese-lavoro.com/2026/11/24/enoturismo-in-italia-un-business-da-27-miliardi-di-euro/"
+   },
+   {
+    "tema": "Regali",
+    "num": "28%",
+    "testo": "di chi userà i buoni aziendali a Natale li spenderà in dolci, vini e specialità.",
+    "fonte": "SWG per Satispay · 24/11",
+    "url": "https://capitalist.it/natale-2026-inflazione-spese-famiglie-tredicesima-welfare-aziendale/"
+   }
+  ],
+  "etichetta": {
+   "tipo": "bianco",
+   "nome": "Etna Bianco Arrigo 2023",
+   "produttore": "Alta Mora (Cusumano)",
+   "zona": "Etna Bianco DOC",
+   "frase": "Il bianco che porta il mare in tavola anche a dicembre.",
+   "testo": [
+    "Lo versi e arriva il pompelmo, fresco come una spremuta del mattino, con una scia salata che ricorda l'aria del mare dopo un bagno. Poi una nota di pietra focaia, come un fiammifero appena acceso. Il sorso è fresco, vivo, e lascia la bocca pulita.",
+    "Non tenerlo da parte per le grandi occasioni. Aprilo un venerdì sera con una pasta alle vongole o con gli amici attorno a un tagliere: è il bianco che fa sembrare vicina l'estate anche in pieno inverno."
+   ],
+   "premi": [
+    {
+     "guida": "Gambero Rosso Vini d'Italia 2027",
+     "premio": "Tre Bicchieri e Bianco dell'Anno",
+     "url": "https://quifinanza.it/lifestyle/food-economy/miglior-vino-bianco-italiano-2027/1022002/"
+    },
+    {
+     "guida": "Bibenda 2027",
+     "premio": "5 Grappoli",
+     "url": "https://www.ilgourmeterrante.it/newsite/bibenda-2027-i-5-grappoli-per-la-puglia-basilicata-calabria-sicilia-e-sardegna-sulla-guida-della-fondazione-italiana-sommelier/"
+    }
+   ]
+  },
+  "segnali": [
+   {
+    "key": "vino",
+    "label": "Vino",
+    "trend": "giu",
+    "num": "2,1 mld €",
+    "sotto": "vino in GDO · gen-set 2026 · −1,5% a valore",
+    "titolo": "Si compra meno, si sceglie meglio",
+    "frase": "Calano fermi e frizzanti, crescono gli spumanti: a scaffale vince il vino scelto per un'occasione.",
+    "fonte": "Osservatorio Federvini · 26/11",
+    "url": "https://winenews.it/it/il-metodo-classico-leader-in-gdo-nei-primi-9-mesi-2026-nel-fuori-casa-piccola-ripresa-dei-consumi_608800/",
+    "sezione": "vino"
+   },
+   {
+    "key": "export",
+    "label": "Export",
+    "trend": "stabile",
+    "num": "+0,3%",
+    "sotto": "export vino a volume · gen-set 2026 · valore −1,6%",
+    "titolo": "Le quantità tengono",
+    "frase": "I volumi esportati restano in pari nei nove mesi: ora la partita è recuperare valore.",
+    "fonte": "Osservatorio Federvini · 26/11",
+    "url": "https://www.igrandivini.com/news/consumi-vino-2026-gdo-metodo-classico-federvini/",
+    "sezione": "export"
+   },
+   {
+    "key": "fuoricasa",
+    "label": "Fuori casa",
+    "trend": "giu",
+    "num": "−2,7%",
+    "sotto": "consumi di vino fuori casa · gen-set 2026 · nel 2025 −7%",
+    "titolo": "Il calo rallenta",
+    "frase": "Il vino fuori casa scende molto meno dell'anno scorso, e la cena vale metà dei bicchieri.",
+    "fonte": "Osservatorio Federvini · 26/11",
+    "url": "https://www.igrandivini.com/news/consumi-vino-2026-gdo-metodo-classico-federvini/",
+    "sezione": "vino"
+   },
+   {
+    "key": "trend",
+    "label": "Trend · Metodo Classico",
+    "trend": "su",
+    "num": "+14%",
+    "sotto": "Metodo Classico in GDO a volume · gen-set 2026",
+    "titolo": "Le bollicine di qualità corrono",
+    "frase": "Al supermercato cresce anche a valore (+9,6%): è la bottiglia delle feste, va messa in vista.",
+    "fonte": "Osservatorio Federvini · 26/11",
+    "url": "https://winenews.it/it/il-metodo-classico-leader-in-gdo-nei-primi-9-mesi-2026-nel-fuori-casa-piccola-ripresa-dei-consumi_608800/",
+    "sezione": "vino"
+   },
+   {
+    "key": "spesa",
+    "label": "Spesa",
+    "trend": "stabile",
+    "num": "61%",
+    "sotto": "chi mangia pesce a Natale e spenderebbe di più per qualità",
+    "titolo": "A Natale conta la qualità",
+    "frase": "Il carovita pesa sulla spesa, ma per il piatto delle feste si guarda prima alla qualità.",
+    "fonte": "SWG per MSC · 27/11",
+    "url": "https://www.ilgiornaledelcibo.it/natale-2026-tavola-tendenze-alimentari/",
+    "sezione": "cibo"
+   },
+   {
+    "key": "olio",
+    "label": "Olio",
+    "trend": "giu",
+    "num": "4,51 €/kg",
+    "sotto": "extravergine all'origine · 3ª settimana di novembre · −6,6%",
+    "titolo": "L'extravergine torna accessibile",
+    "frase": "Il prezzo all'origine continua a scendere: buon momento per listini chiari e confezioni regalo.",
+    "fonte": "ISMEA · 25/11",
+    "url": "https://www.fruitjournal.com/2026/11/25/olio-doliva-prezzi-in-calo-e-pressione-dallestero/",
+    "sezione": "olio"
+   },
+   {
+    "key": "turismo",
+    "label": "Turismo del gusto",
+    "trend": "su",
+    "num": "13,4 mln",
+    "sotto": "enoturisti in Italia · 2025 · +8,5%",
+    "titolo": "La cantina attira sempre di più",
+    "frase": "Un milione di visitatori in più in un anno: i vini dei territori visitati hanno una storia da raccontare.",
+    "fonte": "Monitor Deloitte · 24/11",
+    "url": "https://www.imprese-lavoro.com/2026/11/24/enoturismo-in-italia-un-business-da-27-miliardi-di-euro/",
+    "sezione": "turismo"
+   },
+   {
+    "key": "generazioni",
+    "label": "Generazioni",
+    "trend": "stabile",
+    "num": "388 €",
+    "sotto": "budget regali di Natale dei Millennial · Gen Z 308 €",
+    "titolo": "I trentenni regalano di più",
+    "frase": "I Millennial sono i più propensi a spendere: cofanetti e bottiglie regalo parlano a loro.",
+    "fonte": "Accenture · 24/11",
+    "url": "https://capitalist.it/natale-2026-inflazione-spese-famiglie-tredicesima-welfare-aziendale/",
+    "sezione": "generazioni"
+   }
+  ],
+  "summary": [
+   "Vino in GDO gen-set 2026: 2,1 mld € (−1,5% a valore), Metodo Classico +14% a volume, aperitivi alcolici +4,1% (Osservatorio Federvini).",
+   "Fuori casa il vino cala del 2,7% dopo il −7% del 2025; nel terzo trimestre la cena vale il 50% delle consumazioni.",
+   "Extravergine all'origine a 4,51 €/kg nella terza settimana di novembre (ISMEA).",
+   "Enoturismo in Italia: 13,4 milioni di visitatori nel 2025 (+8,5%) e 2,7 mld € di valore (Monitor Deloitte)."
+  ],
+  "highlights": [
+   {
+    "name": "Vino in GDO",
+    "value": "2,1 mld €",
+    "detail": "gen-set 2026 · −1,5% a valore",
+    "why": "Al supermercato si compra un po' meno vino, ma si sceglie meglio.",
+    "source": "Osservatorio Federvini (Nomisma, TradeLab) via WineNews, 26/11/2026",
+    "url": "https://winenews.it/it/il-metodo-classico-leader-in-gdo-nei-primi-9-mesi-2026-nel-fuori-casa-piccola-ripresa-dei-consumi_608800/"
+   },
+   {
+    "name": "Metodo Classico in GDO",
+    "value": "+14%",
+    "detail": "gen-set 2026 · a volume · +9,6% a valore",
+    "why": "Le bollicine di qualità crescono anche a scaffale.",
+    "source": "Osservatorio Federvini (Nomisma, TradeLab) via WineNews, 26/11/2026",
+    "url": "https://winenews.it/it/il-metodo-classico-leader-in-gdo-nei-primi-9-mesi-2026-nel-fuori-casa-piccola-ripresa-dei-consumi_608800/"
+   },
+   {
+    "name": "Extravergine all'origine",
+    "value": "4,51 €/kg",
+    "detail": "3ª settimana di novembre 2026 · −6,6% sulla settimana",
+    "why": "Il prezzo all'origine continua a scendere.",
+    "source": "ISMEA via FruitJournal, 25/11/2026",
+    "url": "https://www.fruitjournal.com/2026/11/25/olio-doliva-prezzi-in-calo-e-pressione-dallestero/"
+   },
+   {
+    "name": "Enoturisti in Italia",
+    "value": "13,4 mln",
+    "detail": "2025 · +8,5% sul 2024",
+    "why": "Le cantine attirano un milione di visitatori in più.",
+    "source": "Monitor Deloitte via Imprese Lavoro, 24/11/2026",
+    "url": "https://www.imprese-lavoro.com/2026/11/24/enoturismo-in-italia-un-business-da-27-miliardi-di-euro/"
+   },
+   {
+    "name": "Export vino a volume",
+    "value": "+0,3%",
+    "detail": "gen-set 2026 · valore −1,6%",
+    "why": "Le quantità esportate tornano in pari.",
+    "source": "Osservatorio Federvini (Nomisma, TradeLab) via I Grandi Vini, 26/11/2026",
+    "url": "https://www.igrandivini.com/news/consumi-vino-2026-gdo-metodo-classico-federvini/"
+   }
+  ],
+  "generazioni_box": {
+   "vino": {
+    "title": "Il vino per generazione",
+    "intro": "I giovani si avvicinano al vino, e ci arrivano dal ristorante e dal gusto: tra i 18 e i 24 anni i consumatori di vino sono passati dal 39% al 47% della loro fascia d'età.",
+    "cards": [
+     {
+      "gen": "Gen Z",
+      "take": "Beve meno, ma sceglie con gusto e cura: il vino è parte dell'uscita.",
+      "rows": [
+       {
+        "k": "Il vino è un must fuori casa",
+        "v": "97%",
+        "info": "Quota per cui il vino è un «must» fuori casa. Base non dichiarata."
+       },
+       {
+        "k": "Ristorante luogo preferito",
+        "v": "86%",
+        "info": "Il ristorante indicato come luogo preferito per bere vino fuori casa."
+       },
+       {
+        "k": "Primo motivo di scelta: il gusto",
+        "v": "50%",
+        "info": "Quota che indica «mi piace il gusto» come primo criterio."
+       },
+       {
+        "k": "Comprerebbe vino in lattina",
+        "v": "40%",
+        "info": "Intenzione, non acquisto reale: 4 su 10 lo comprerebbero."
+       },
+       {
+        "k": "Comprerebbe vino in pouch",
+        "v": "17%",
+        "info": "Intenzione di acquisto del vino in busta (pouch)."
+       },
+       {
+        "k": "Legge consigli e recensioni online",
+        "v": "61%",
+        "info": "Quota che si informa su siti e blog quando compra vino online."
+       },
+       {
+        "k": "Vini con più conversione all'acquisto",
+        "v": "Amarone, Barbaresco, Taurasi, Bolgheri, Chianti",
+        "info": "Classifica per tasso di conversione all'acquisto (IWSR); Amarone al 68%."
+       }
+      ]
+     },
+     {
+      "gen": "Millennial",
+      "take": "Il vino è il compagno delle uscite: Prosecco in testa, e ora anche i grandi rossi.",
+      "rows": [
+       {
+        "k": "Il vino è un must fuori casa",
+        "v": "87%",
+        "info": "Quota per cui il vino è un «must» fuori casa. Base non dichiarata."
+       },
+       {
+        "k": "Ristorante luogo preferito",
+        "v": "76%",
+        "info": "Il ristorante indicato come luogo preferito per bere vino fuori casa."
+       },
+       {
+        "k": "Legge consigli e recensioni online",
+        "v": "38%",
+        "info": "Quota che si informa su siti e blog quando compra vino online."
+       },
+       {
+        "k": "Vino preferito",
+        "v": "Prosecco",
+        "info": "Il vino preferito dai Millennial in su."
+       },
+       {
+        "k": "Quota tra chi beve Brunello",
+        "v": "35%",
+        "info": "Italia, 29–44 anni: circa 1,4 milioni; nel pubblico del vino sono il 21%."
+       }
+      ]
+     },
+     {
+      "gen": "Gen X",
+      "take": "Fedele ai classici: il Prosecco è il suo vino preferito.",
+      "rows": [
+       {
+        "k": "Il vino è un must fuori casa",
+        "v": "n.d.",
+        "info": "Dato non pubblicato dalla fonte."
+       },
+       {
+        "k": "Ristorante luogo preferito",
+        "v": "~60%",
+        "info": "Valore unico per Gen X e Boomer insieme."
+       },
+       {
+        "k": "Vino preferito",
+        "v": "Prosecco",
+        "info": "Il vino più amato da Gen X, Boomer e Millennial."
+       }
+      ]
+     },
+     {
+      "gen": "Boomer",
+      "take": "Il vino resta il compagno della tavola: si sceglie per abbinarlo al cibo.",
+      "rows": [
+       {
+        "k": "Il vino è un must fuori casa",
+        "v": "64%",
+        "info": "Quota per cui il vino è un «must» fuori casa. Base non dichiarata."
+       },
+       {
+        "k": "Ristorante luogo preferito",
+        "v": "~60%",
+        "info": "Valore unico per Gen X e Boomer insieme."
+       },
+       {
+        "k": "Primo motivo di scelta: l'abbinamento al cibo",
+        "v": "70%",
+        "info": "Quota per cui il primo motivo è accompagnare il pasto."
+       },
+       {
+        "k": "Comprerebbe vino in lattina",
+        "v": "4%",
+        "info": "Intenzione, non acquisto reale."
+       },
+       {
+        "k": "Comprerebbe vino in pouch",
+        "v": "0%",
+        "info": "Intenzione di acquisto del vino in busta (pouch)."
+       },
+       {
+        "k": "Vino preferito",
+        "v": "Prosecco",
+        "info": "Il vino più amato da Gen X, Boomer e Millennial."
+       }
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "source": "Osservatorio UIV-Vinitaly su base IWSR, Italia, via WineNews, 26/03/2026",
+      "url": "https://winenews.it/it/vinitaly-2026-i-consumatori-di-vino-crescono-grazie-ai-giovani-che-amano-i-rossi-ma-bevono-meno_585935/"
+     },
+     {
+      "source": "Osservatorio UIV per il Consorzio del Brunello, Italia, via I Grandi Vini, 20/11/2026",
+      "url": "https://www.igrandivini.com/news/brunello-montalcino-2026-vendite-millennials/"
+     }
+    ],
+    "updated": "2026-11-30",
+    "note": "Dati Italia, Osservatorio UIV-Vinitaly su elaborazioni IWSR e survey; la fonte non dichiara base e campione delle percentuali. Nella fonte la Gen Z è «under 28» e i Millennial hanno 29–44 anni. Dato Brunello (Osservatorio UIV, 20/11/2026): Millennial definiti 29–44 anni; base e campione non dichiarati."
+   },
+   "ristorante": {
+    "title": "Al ristorante per generazione",
+    "intro": "La Gen Z è il cliente più assiduo del fuori casa. La spesa media per generazione non è pubblicata in modo completo: per i giovani lo scontrino fuori casa è di 18 € contro 10 € di media; FIPE stima lo scontrino medio 2025 a 10,70 € (+3%).",
+    "cards": [
+     {
+      "gen": "Gen Z",
+      "take": "Esce più di tutti e spende di più: il fuori casa è la sua socialità.",
+      "rows": [
+       {
+        "k": "Va al ristorante tradizionale ogni giorno",
+        "v": "13%",
+        "info": "Italia. Il 17% non ci è mai andato."
+       },
+       {
+        "k": "Usa il delivery ogni giorno",
+        "v": "17%",
+        "info": "Italia; il 29% almeno una volta a settimana."
+       },
+       {
+        "k": "Spesa media alta o molto alta",
+        "v": "41%",
+        "info": "Quota che colloca la sua spesa media in «alta» o «molto alta», Italia."
+       },
+       {
+        "k": "Scontrino fuori casa (giovani)",
+        "v": "18 €",
+        "info": "Contro 10 € di media; la fonte dice «giovani» senza fascia d'età."
+       }
+      ]
+     },
+     {
+      "gen": "Millennial",
+      "take": "Usa tutti i canali insieme: ristorante, fast food, pub e delivery.",
+      "rows": [
+       {
+        "k": "Frequenta più canali insieme",
+        "v": "sì",
+        "info": "Ristoranti, fast food, pub/café e delivery, abitualmente (Italia)."
+       }
+      ]
+     },
+     {
+      "gen": "Gen X",
+      "take": "Le fonti italiane non pubblicano ancora dati sul fuori casa della Gen X: li aggiungiamo appena escono.",
+      "rows": [
+       {
+        "k": "Dati italiani sul fuori casa",
+        "v": "n.d.",
+        "info": "Dato non pubblicato dalle fonti italiane."
+       }
+      ]
+     },
+     {
+      "gen": "Boomer",
+      "take": "Esce meno e preferisce la tavola tradizionale alle catene e al delivery.",
+      "rows": [
+       {
+        "k": "Spesa media alta o molto alta",
+        "v": "26%",
+        "info": "Quota che colloca la sua spesa media in «alta» o «molto alta», Italia."
+       },
+       {
+        "k": "Preferisce fare a meno del delivery",
+        "v": "oltre la metà",
+        "info": "Oltre la metà dei Boomer preferisce farne a meno, Italia."
+       }
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "source": "Rapporto Ristorazione FIPE–Bain & Company, Italia, 27/05/2026",
+      "url": "https://www.bain.com/it/about-bain/media-center/press-releases/italy/2023222/Ristorazione-gen-z-sul-podio-della-spesa-in-europa-ma-attesa-contrazione-dei-consumi/"
+     },
+     {
+      "source": "FIPE, Rapporto Ristorazione 2026 (dati 2025)",
+      "url": "https://www.fipe.it/wp-content/uploads/2026/04/Sintesi-per-la-stampa.pdf"
+     },
+     {
+      "source": "Osservatorio UIV-Vinitaly, Italia, via WineNews, 26/03/2026",
+      "url": "https://winenews.it/it/vinitaly-2026-i-consumatori-di-vino-crescono-grazie-ai-giovani-che-amano-i-rossi-ma-bevono-meno_585935/"
+     }
+    ],
+    "updated": "2026-11-30",
+    "note": "Italia: FIPE-Bain e UIV-Vinitaly. Le fonti non dichiarano campione, periodo dei dati per generazione e anni di nascita."
+   }
+  },
+  "lettura": {
+   "title": "Meno abitudine, più occasioni",
+   "text": "Il vino al supermercato cala dell'1,5% a valore nei primi nove mesi, ma il Metodo Classico cresce del 14% a volume: la bottiglia si compra per un motivo. Fuori casa il calo rallenta (−2,7% dopo il −7% del 2025) e la cena vale metà dei bicchieri. Intorno, l'enoturismo cresce a 13,4 milioni di visitatori: il vino che ha una storia e un'occasione trova sempre chi lo sceglie."
+  },
+  "sections": [
+   {
+    "key": "vino",
+    "title": "Vino",
+    "items": [
+     {
+      "num": "2,1 mld €",
+      "text": "Gen-set 2026: il vino in GDO vende 2,1 mld € (−1,5% a valore, quasi −3% a volume); calano fermi e frizzanti, crescono gli spumanti.",
+      "why": "Al supermercato si compra meno vino, ma non tutto il vino.",
+      "source": "Osservatorio Federvini (Nomisma, TradeLab) via WineNews, 26/11/2026",
+      "url": "https://winenews.it/it/il-metodo-classico-leader-in-gdo-nei-primi-9-mesi-2026-nel-fuori-casa-piccola-ripresa-dei-consumi_608800/"
+     },
+     {
+      "num": "+14%",
+      "text": "Il Metodo Classico italiano in GDO cresce del 14% a volume e del 9,6% a valore nei primi nove mesi del 2026.",
+      "why": "Le bollicine di qualità sono la scelta delle occasioni.",
+      "source": "Osservatorio Federvini (Nomisma, TradeLab) via WineNews, 26/11/2026",
+      "url": "https://winenews.it/it/il-metodo-classico-leader-in-gdo-nei-primi-9-mesi-2026-nel-fuori-casa-piccola-ripresa-dei-consumi_608800/"
+     },
+     {
+      "num": "+4,1%",
+      "text": "Nei primi nove mesi del 2026 gli aperitivi alcolici in GDO crescono del 4,1% a valore; gli spiriti valgono 906 mln €, stabili.",
+      "why": "L'aperitivo in casa è un'occasione che cresce.",
+      "source": "Osservatorio Federvini (Nomisma, TradeLab) via WineNews, 26/11/2026",
+      "url": "https://winenews.it/it/il-metodo-classico-leader-in-gdo-nei-primi-9-mesi-2026-nel-fuori-casa-piccola-ripresa-dei-consumi_608800/"
+     },
+     {
+      "num": "−2,7%",
+      "text": "Fuori casa i consumi di vino calano del 2,7% nei nove mesi, dopo il −7% del 2025; le bollicine fuori casa fanno −3,1%.",
+      "why": "Il calo fuori casa rallenta rispetto all'anno scorso.",
+      "source": "Osservatorio Federvini (Nomisma, TradeLab) via I Grandi Vini, 26/11/2026",
+      "url": "https://www.igrandivini.com/news/consumi-vino-2026-gdo-metodo-classico-federvini/"
+     },
+     {
+      "num": "50%",
+      "text": "Nel terzo trimestre 2026 la cena vale il 50% delle consumazioni di vino fuori casa.",
+      "why": "Il vino fuori casa si beve soprattutto a cena.",
+      "source": "Osservatorio Federvini (Nomisma, TradeLab) via I Grandi Vini, 26/11/2026",
+      "url": "https://www.igrandivini.com/news/consumi-vino-2026-gdo-metodo-classico-federvini/"
+     },
+     {
+      "num": "25–30 €",
+      "text": "Valori indicativi FIVI: una bottiglia acquistata dal ristorante a 10 € viene proposta in carta a 25-30 €.",
+      "why": "Il ricarico pesa sulla scelta del vino al ristorante.",
+      "source": "FIVI via Tenute Agricole 24, 27/11/2026 (fonte secondaria)",
+      "url": "https://www.tenuteagricole24.it/trend-del-vino-in-italia-settimana-dal-23-al-27-novembre-2026/"
+     },
+     {
+      "num": "13,45 mld €",
+      "text": "Bilanci 2025 di 992 imprese vitivinicole italiane: fatturato aggregato 13,45 mld €, ricavi −2,8%, il 45,7% con ricavi in crescita.",
+      "why": "Quasi una cantina su due ha fatto crescere i ricavi.",
+      "source": "Management DiVino via Tenute Agricole 24, 27/11/2026 (fonte secondaria)",
+      "url": "https://www.tenuteagricole24.it/trend-del-vino-in-italia-settimana-dal-23-al-27-novembre-2026/"
+     }
+    ]
+   },
+   {
+    "key": "cibo",
+    "title": "Cibo e agroalimentare",
+    "items": [
+     {
+      "num": "61%",
+      "text": "Tra chi porterà il pesce in tavola a Natale, il 61% è disposto a spendere di più per la qualità; il 58% dice che il carovita influenzerà gli acquisti.",
+      "why": "Si spende con attenzione, ma la qualità resta la priorità.",
+      "source": "SWG per MSC via Il Giornale del Cibo, 27/11/2026 (fonte secondaria)",
+      "url": "https://www.ilgiornaledelcibo.it/natale-2026-tavola-tendenze-alimentari/"
+     },
+     {
+      "num": "65%",
+      "text": "Il 65% preferisce comprare meno pesce purché da pesca sostenibile; spaghetti alle vongole e frittura di pesce al 44% ciascuno.",
+      "why": "Meno quantità, più attenzione a cosa si mette nel piatto.",
+      "source": "SWG per MSC via Il Giornale del Cibo, 27/11/2026 (fonte secondaria)",
+      "url": "https://www.ilgiornaledelcibo.it/natale-2026-tavola-tendenze-alimentari/"
+     },
+     {
+      "num": "63%",
+      "text": "Tra oltre 500 pasticceri artigiani, il 63% prevede di aumentare la produzione di panettoni per il Natale 2026 e il 58% terrà i prezzi invariati.",
+      "why": "Il panettone artigianale punta su più pezzi a prezzo fermo.",
+      "source": "Osservatorio Goloasi via Il Giornale del Cibo, 27/11/2026 (fonte secondaria)",
+      "url": "https://www.ilgiornaledelcibo.it/natale-2026-tavola-tendenze-alimentari/"
+     },
+     {
+      "num": "28%",
+      "text": "Tra i dipendenti che useranno i buoni aziendali a Natale, il 57% li spenderà in alimenti per pranzi e cene, il 28% in dolci, vini e specialità.",
+      "why": "Il welfare aziendale finisce anche sulla tavola delle feste.",
+      "source": "SWG per Satispay via Capitalist, 24/11/2026 (fonte secondaria)",
+      "url": "https://capitalist.it/natale-2026-inflazione-spese-famiglie-tredicesima-welfare-aziendale/"
+     },
+     {
+      "num": "+9,2%",
+      "text": "In GDO l'aceto di mele cresce del 9,2% a valore e del 10,7% a volume nei primi nove mesi del 2026; gli aceti valgono 113 mln €.",
+      "why": "Piccole categorie di benessere crescono anche a scaffale.",
+      "source": "Osservatorio Federvini (Nomisma, TradeLab) via WineNews, 26/11/2026",
+      "url": "https://winenews.it/it/il-metodo-classico-leader-in-gdo-nei-primi-9-mesi-2026-nel-fuori-casa-piccola-ripresa-dei-consumi_608800/"
+     }
+    ]
+   },
+   {
+    "key": "olio",
+    "title": "Olio d'oliva",
+    "items": [
+     {
+      "num": "4,51 €/kg",
+      "text": "Nella terza settimana di novembre l'extravergine all'origine vale in media 4,51 €/kg in Italia, −6,6% sulla settimana precedente.",
+      "why": "Il prezzo all'origine continua a scendere.",
+      "source": "ISMEA via FruitJournal, 25/11/2026",
+      "url": "https://www.fruitjournal.com/2026/11/25/olio-doliva-prezzi-in-calo-e-pressione-dallestero/"
+     },
+     {
+      "num": "4,75 €/kg",
+      "text": "A ottobre 2026 l'extravergine all'origine vale in media 4,75 €/kg, −47,6% su ottobre 2025 e −1,3% su settembre.",
+      "why": "In un anno il prezzo all'origine si è quasi dimezzato.",
+      "source": "ISMEA via FruitJournal, 25/11/2026",
+      "url": "https://www.fruitjournal.com/2026/11/25/olio-doliva-prezzi-in-calo-e-pressione-dallestero/"
+     },
+     {
+      "num": "+9,9%",
+      "text": "A ottobre i costi dei mezzi di produzione per l'olio d'oliva salgono del 9,9% su un anno (indice ISMEA).",
+      "why": "Per i frantoi i costi salgono mentre i prezzi scendono.",
+      "source": "ISMEA via FruitJournal, 25/11/2026",
+      "url": "https://www.fruitjournal.com/2026/11/25/olio-doliva-prezzi-in-calo-e-pressione-dallestero/"
+     },
+     {
+      "num": "280.000 t",
+      "text": "Per la campagna 2026/27 le stime preliminari indicano una produzione italiana di circa 280 mila tonnellate, circa −14% sulla precedente.",
+      "why": "Raccolto più piccolo dopo un'annata abbondante.",
+      "source": "Consiglio Oleicolo Internazionale via FruitJournal, 25/11/2026 (stima preliminare)",
+      "url": "https://www.fruitjournal.com/2026/11/25/olio-doliva-prezzi-in-calo-e-pressione-dallestero/"
+     }
+    ]
+   },
+   {
+    "key": "turismo",
+    "title": "Turismo del gusto",
+    "abstract": "L'enoturismo italiano cresce ancora: più visitatori, più valore e una domanda che cerca esperienze vere nel territorio, prenotate online. Per cantine e territori il turista del vino è anche un cliente che torna a cercare quelle bottiglie a casa.",
+    "items": [
+     {
+      "num": "13,4 mln",
+      "text": "Nel 2025 l'enoturismo italiano conta circa 13,4 milioni di visitatori, un milione in più del 2024 (+8,5%).",
+      "why": "Sempre più persone scelgono di visitare una cantina.",
+      "source": "Monitor Deloitte via Imprese Lavoro, 24/11/2026",
+      "url": "https://www.imprese-lavoro.com/2026/11/24/enoturismo-in-italia-un-business-da-27-miliardi-di-euro/"
+     },
+     {
+      "num": "2,7 mld €",
+      "text": "L'enoturismo in Italia vale 2,7 mld €, con una crescita media annua dell'11% nel 2021-2025.",
+      "why": "Il turismo del vino è un settore economico vero.",
+      "source": "Monitor Deloitte via Qualivita, 25/11/2026",
+      "url": "https://www.qualivita.it/news/gli-enoturisti-sono-134-milioni-e-il-comparto-vale-27-miliardi/"
+     },
+     {
+      "num": "72%",
+      "text": "Il 72% degli enoturisti prenota online; il 50% cerca un'esperienza immersiva nel territorio, tra campagne e borghi.",
+      "why": "La visita si sceglie in rete e si vive nel territorio.",
+      "source": "Monitor Deloitte via Imprese Lavoro, 24/11/2026",
+      "url": "https://www.imprese-lavoro.com/2026/11/24/enoturismo-in-italia-un-business-da-27-miliardi-di-euro/"
+     }
+    ]
+   },
+   {
+    "key": "export",
+    "title": "Export",
+    "items": [
+     {
+      "num": "+0,3%",
+      "text": "Nei primi nove mesi del 2026 l'export di vino italiano cresce dello 0,3% a volume e cala dell'1,6% a valore.",
+      "why": "Le quantità tornano in pari, il valore va recuperato.",
+      "source": "Osservatorio Federvini (Nomisma, TradeLab) via I Grandi Vini, 26/11/2026",
+      "url": "https://www.igrandivini.com/news/consumi-vino-2026-gdo-metodo-classico-federvini/"
+     },
+     {
+      "num": "oltre +4%",
+      "text": "Nei primi nove mesi del 2026 l'export di bollicine italiane cresce di oltre il 4% in valore.",
+      "why": "Gli spumanti restano il traino dell'export.",
+      "source": "UIV via Tenute Agricole 24, 27/11/2026 (fonte secondaria)",
+      "url": "https://www.tenuteagricole24.it/trend-del-vino-in-italia-settimana-dal-23-al-27-novembre-2026/"
+     }
+    ]
+   },
+   {
+    "key": "generazioni",
+    "title": "Generazioni di consumatori",
+    "label": "Dati con fonte",
+    "items": [
+     {
+      "num": "388 €",
+      "text": "Per i regali di Natale 2026 i Millennial (nati 1981-1996) prevedono un budget fino a 388 €, la Gen Z (1997-2012) fino a 308 €.",
+      "why": "I trenta-quarantenni sono i più propensi a spendere per le feste.",
+      "source": "Accenture Holiday Shopping Survey via Capitalist, 24/11/2026 (fonte secondaria)",
+      "url": "https://capitalist.it/natale-2026-inflazione-spese-famiglie-tredicesima-welfare-aziendale/"
+     },
+     {
+      "num": "351 €",
+      "text": "Il budget medio per le feste è di 351 € a persona, −19% sull'anno scorso; i cibi e le bevande sono tra le spese previste dal 48%.",
+      "why": "Si spende meno, e cibo e bevande restano tra i regali.",
+      "source": "Accenture Holiday Shopping Survey via Radiocor, 21/11/2026 (ultimo riferimento disponibile, fuori finestra)",
+      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/consumi-accenture-rialzo-prezzi-impatta-su-shopping-natale-budget-medio-19-a-351-euro-nRC_21112026_1713_353154514.html"
+     }
+    ],
+    "interpretation": "Alle feste ogni generazione arriva con un portafoglio diverso: i Millennial hanno più spazio per regalare, la Gen Z sceglie con budget più stretti. Per chi vende vino e cibo è un invito a costruire proposte regalo su più fasce di prezzo, dalla bottiglia curata a pochi euro al cofanetto importante."
+   }
+  ],
+  "osservatorio": {
+   "aggiornato": "2026-11-30",
+   "titolo": "Le generazioni a tavola",
+   "sottotitolo": "Come mangiano, bevono ed escono Gen Z, Millennial, Gen X e Boomer in Italia. Ogni lunedì un dato nuovo, sempre con la fonte.",
+   "sorpresa": {
+    "titolo": "Chi vuole bere meno? I Boomer, non i giovani.",
+    "testo": [
+     "Bere con misura non è una moda della Gen Z: è una scelta che attraversa tutte le età, e i più convinti sono proprio i più grandi.",
+     "Per chi produce e chi serve è una buona notizia: il pubblico chiede qualità e occasioni giuste, non quantità. Meno quantità, più valore nel bicchiere."
+    ],
+    "misura": "Quota che prevede di bere meno alcol nei prossimi 12-18 mesi · Italia",
+    "fonte": "Rapporto Coop 2026, via Vinetur, 10/09/2026",
+    "url": "https://www.vinetur.com/it/20260910106931/italian-supermarket-wine-sales-fell-97-from-2019-to-2026-coop-says.html",
+    "barre": [
+     {
+      "gen": "Boomer",
+      "v": 47,
+      "label": "47%"
+     },
+     {
+      "gen": "Gen X",
+      "v": 44,
+      "label": "44%"
+     },
+     {
+      "gen": "Gen Z",
+      "v": 42,
+      "label": "42%"
+     },
+     {
+      "gen": "Millennial",
+      "v": 33,
+      "label": "33%"
+     }
+    ]
+   },
+   "carte": [
+    {
+     "gen": "Gen Z",
+     "take": "Esce più di tutti e sceglie il vino per il gusto: il fuori casa è la sua socialità.",
+     "righe": [
+      {
+       "k": "Vuole bere meno",
+       "v": "42%"
+      },
+      {
+       "k": "Vino irrinunciabile fuori casa",
+       "v": "97%"
+      },
+      {
+       "k": "Ristorante, luogo preferito per il vino",
+       "v": "86%"
+      },
+      {
+       "k": "Sceglie il vino anche per stile",
+       "v": "43%"
+      },
+      {
+       "k": "Spesa fuori casa alta o molto alta",
+       "v": "41%"
+      }
+     ],
+     "segno": "4 su 10 comprerebbero il vino in lattina."
+    },
+    {
+     "gen": "Millennial",
+     "take": "Il vino è il compagno delle uscite, e ora scopre i grandi rossi.",
+     "righe": [
+      {
+       "k": "Vuole bere meno",
+       "v": "33%"
+      },
+      {
+       "k": "Vino irrinunciabile fuori casa",
+       "v": "87%"
+      },
+      {
+       "k": "Ristorante, luogo preferito per il vino",
+       "v": "76%"
+      },
+      {
+       "k": "Sceglie il vino anche per stile",
+       "v": "n.d."
+      },
+      {
+       "k": "Spesa fuori casa alta o molto alta",
+       "v": "n.d."
+      }
+     ],
+     "segno": "È il 35% di chi beve Brunello, contro il 21% del pubblico del vino."
+    },
+    {
+     "gen": "Gen X",
+     "take": "Fedele ai classici: il Prosecco resta il suo vino preferito.",
+     "righe": [
+      {
+       "k": "Vuole bere meno",
+       "v": "44%"
+      },
+      {
+       "k": "Vino irrinunciabile fuori casa",
+       "v": "n.d."
+      },
+      {
+       "k": "Ristorante, luogo preferito per il vino",
+       "v": "~60%"
+      },
+      {
+       "k": "Sceglie il vino anche per stile",
+       "v": "n.d."
+      },
+      {
+       "k": "Spesa fuori casa alta o molto alta",
+       "v": "n.d."
+      }
+     ],
+     "segno": "Il Prosecco è il suo vino preferito, come per Millennial e Boomer."
+    },
+    {
+     "gen": "Boomer",
+     "take": "Il vino resta il compagno della tavola, e il cibo non si spreca.",
+     "righe": [
+      {
+       "k": "Vuole bere meno",
+       "v": "47%"
+      },
+      {
+       "k": "Vino irrinunciabile fuori casa",
+       "v": "64%"
+      },
+      {
+       "k": "Ristorante, luogo preferito per il vino",
+       "v": "~60%"
+      },
+      {
+       "k": "Sceglie il vino anche per stile",
+       "v": "7%"
+      },
+      {
+       "k": "Spesa fuori casa alta o molto alta",
+       "v": "26%"
+      }
+     ],
+     "segno": "Il 70% sceglie il vino per abbinarlo al cibo."
+    }
+   ],
+   "confronto": {
+    "tema": "il budget dei regali di Natale",
+    "titolo": "I Millennial pronti a regalare di più",
+    "lati": [
+     {
+      "gen": "Millennial",
+      "num": "388 €",
+      "testo": "il budget massimo previsto per i regali di Natale 2026: sono i più propensi a spendere."
+     },
+     {
+      "gen": "Gen Z",
+      "num": "308 €",
+      "testo": "il budget massimo previsto per i regali di Natale 2026, 80 € in meno."
+     }
+    ],
+    "lettura": "Chi ha tra 30 e 45 anni arriva alle feste con più spazio per regalare: è il pubblico giusto per cofanetti e bottiglie importanti. Per la Gen Z servono idee curate a prezzo contenuto. Negozi e produttori possono parlare a entrambi con un assortimento regalo a più fasce di prezzo.",
+    "fonte": "Accenture Holiday Shopping Survey 2026 (Italia), via Capitalist, 24/11/2026",
+    "url": "https://capitalist.it/natale-2026-inflazione-spese-famiglie-tredicesima-welfare-aziendale/"
+   },
+   "temi": [
+    {
+     "attivo": true,
+     "stato": "In corso · novembre",
+     "titolo": "Bere meno, bere meglio",
+     "num": "42%",
+     "testo": "degli italiani pensa di bere meno alcol nei prossimi 12-18 mesi. I più convinti sono i Boomer."
+    },
+    {
+     "stato": "Prossimo · dicembre",
+     "titolo": "Bollicine contro vini fermi",
+     "num": "+20,9%",
+     "testo": "spumanti e Champagne al supermercato dal 2019 al 2026, mentre il vino nel complesso fa −9,7% in volume."
+    },
+    {
+     "stato": "In arrivo",
+     "titolo": "Gli over 50 che spendono",
+     "num": "67,7%",
+     "testo": "dei consumi delle famiglie italiane viene dagli over 50. Entro il 2035 oltre il 70%."
+    },
+    {
+     "stato": "In arrivo",
+     "titolo": "I giovani tornano al vino",
+     "num": "47%",
+     "testo": "dei 18-24enni beve vino: nel 2011 erano il 39%."
+    },
+    {
+     "stato": "In arrivo",
+     "titolo": "Le giovani donne e i grandi rossi",
+     "num": "47%",
+     "testo": "delle under 34 che conoscono il Brunello lo compra. Tra gli uomini della stessa età il 22%."
+    },
+    {
+     "stato": "In arrivo",
+     "titolo": "Lo spreco a tavola",
+     "num": "352 g",
+     "testo": "di cibo sprecato a settimana nelle famiglie dei Boomer, contro 799 g della Gen Z."
+    }
+   ],
+   "metodo": "Solo dati riferiti all'Italia. Il Rapporto Coop non pubblica le fasce d'età usate per le generazioni; per l'Osservatorio UIV-Vinitaly la Gen Z è «under 28» e i Millennial hanno 29–44 anni. Il valore ~60% del ristorante vale per Gen X e Boomer insieme. Le fonti non dichiarano base e campione delle percentuali, salvo dove indicato. Il confronto sui regali di Natale (Accenture) usa le definizioni Millennial 1981–1996 e Gen Z 1997–2012 riportate dalla fonte; i valori sono budget previsti, non spese effettive.",
+   "fonti": [
+    {
+     "source": "Rapporto Coop 2026, via Vinetur, 10/09/2026 — intenzione di bere meno; vino e spumanti in GDO 2019-2026",
+     "url": "https://www.vinetur.com/it/20260910106931/italian-supermarket-wine-sales-fell-97-from-2019-to-2026-coop-says.html"
+    },
+    {
+     "source": "Osservatorio UIV-Vinitaly su base Istat e IWSR, via AGI, 26/03/2026 — vino fuori casa, ristorante, stile, 18-24enni",
+     "url": "https://www.agi.it/economia/news/2026-03-26/vino-consumi-italia-36315914/"
+    },
+    {
+     "source": "Osservatorio UIV-Vinitaly, via WineNews, 26/03/2026 — lattina, abbinamento, Prosecco",
+     "url": "https://winenews.it/it/vinitaly-2026-i-consumatori-di-vino-crescono-grazie-ai-giovani-che-amano-i-rossi-ma-bevono-meno_585935/"
+    },
+    {
+     "source": "Rapporto Ristorazione FIPE–Bain & Company, 27/05/2026 — spesa fuori casa alta o molto alta",
+     "url": "https://www.bain.com/it/about-bain/media-center/press-releases/italy/2023222/Ristorazione-gen-z-sul-podio-della-spesa-in-europa-ma-attesa-contrazione-dei-consumi/"
+    },
+    {
+     "source": "Osservatorio UIV per il Consorzio del Brunello, via Montalcino News, 20/11/2026 — Millennial e giovani donne",
+     "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/"
+    },
+    {
+     "source": "Rome Business School su dati Istat, via QN, 13/01/2026 — consumi degli over 50",
+     "url": "https://www.quotidiano.net/economia/silver-economy-gli-over-50-generano-il-67-7-dei-consumi-in-italia-4afaa2a1"
+    },
+    {
+     "source": "Waste Watcher International, «Il caso Italia 2026», via Sky TG24, 03/02/2026 — spreco per generazione",
+     "url": "https://tg24.sky.it/economia/2026/02/03/spreco-alimentare-italia-dati"
+    },
+    {
+     "source": "Accenture Holiday Shopping Survey 2026, via Capitalist, 24/11/2026 — budget regali di Natale per generazione",
+     "url": "https://capitalist.it/natale-2026-inflazione-spese-famiglie-tredicesima-welfare-aziendale/"
+    }
+   ]
+  }
+ },
+ {
   "id": "n-2026-11-23",
   "number": 2,
   "date": "2026-11-23",
