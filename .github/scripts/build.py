@@ -167,7 +167,7 @@ def page(title, desc, url, prefix, body, nav_current, extra_ld=None, og_type="we
 <footer><div class="wrap">
   <div><a class="brand" href="{p}index.html">Radar<span style="color:var(--accent)">.</span> Vino Cibo Olio</a>
   <p>Settimanale indipendente a cura di Emiliano De Venuti. Fonti pubbliche: istituti di statistica, associazioni, osservatori e stampa di settore. Dove la fonte è secondaria è indicato. I dati provvisori possono essere rivisti.</p></div>
-  <div><div class="lab" style="color:#9a9a96">Esplora</div><p><a href="{p}index.html">Questa settimana</a><br><a href="{p}osservatorio-generazioni.html">Osservatorio generazioni</a><br><a href="{p}il-comportamento.html">Il Comportamento</a><br><a href="{p}letture/index.html">Letture</a><br><a href="{p}index.html#archivio">Archivio</a><br><a href="{p}chi-sono.html">Chi sono</a></p></div>
+  <div><div class="lab" style="color:#9a9a96">Esplora</div><p><a href="{p}index.html">Questa settimana</a><br><a href="{p}osservatorio-generazioni.html">Osservatorio generazioni</a><br><a href="{p}cantina.html">La cantina del lunedì</a><br><a href="{p}il-comportamento.html">Il Comportamento</a><br><a href="{p}letture/index.html">Letture</a><br><a href="{p}index.html#archivio">Archivio</a><br><a href="{p}chi-sono.html">Chi sono</a></p></div>
   <div><div class="lab" style="color:#9a9a96">Legal</div><p><a href="{p}privacy.html">Privacy</a><br>emilianodevenuti.it © {datetime_year()}</p></div>
 </div></footer>
 <div class="bar"><div class="wrap"><span><b>Ogni lunedì</b> <span class="opt">· {e(bar)}</span></span><a href="{p}index.html#archivio">Archivio →</a></div></div>
@@ -182,7 +182,7 @@ _YEAR = ["2026"]
 
 def nav_links(p, cur_key=""):
     items = [("home", "index.html", "Questa settimana", ""), ("gen", "osservatorio-generazioni.html", "Generazioni", ""),
-             ("comp", "il-comportamento.html", "Il Comportamento", ""), ("letture", "letture/index.html", "Letture", "opt"),
+             ("cantina", "cantina.html", "La cantina", ""), ("comp", "il-comportamento.html", "Il Comportamento", "opt"),
              ("arch", "index.html#archivio", "Archivio", "opt"), ("chi", "chi-sono.html", "Chi sono", "opt")]
     out = []
     for k, href, lbl, cls in items:
@@ -506,7 +506,7 @@ RADAR2_CSS = """/* Radar · home e Osservatorio (generato da build.py) */
 .r2-wine p{font-size:18px;line-height:1.6;margin:0 0 14px;max-width:68ch}
 .r2-wine p.r2-em{font-family:var(--f-brand);font-weight:700;font-size:21px;line-height:1.35}
 .r2-wine .r2-sig{font-size:14px;color:var(--muted)}.r2-wine .r2-sig b{color:var(--ink)}
-.r2-wine .r2-prem{font-size:13px;color:var(--muted);margin-top:12px}.r2-wine .r2-prem a{color:inherit}
+.r2-perche{margin:4px 0 14px;font-size:15px;line-height:1.5;border-left:3px solid var(--red);padding-left:12px;max-width:68ch}.r2-perche span{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:2px}\n.r2-cant{color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap}
 .r2-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:56px 0 16px;flex-wrap:wrap}
 .r2-h h2{font-family:var(--f-brand);font-weight:800;font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;line-height:1.08;margin:6px 0 0}
 .r2-leg{font-size:13px;color:var(--muted)}
@@ -575,21 +575,19 @@ def _src(fonte, url):
     return e(fonte)
 
 
-def etichetta_html(it, show_premi=False):
+def etichetta_html(it, show_premi=False, prefix=""):
     w = it.get("etichetta")
     if not w:
         return ""
     tipo = TIPO_VINO.get(w.get("tipo", ""), "")
     pr = " · ".join(x for x in [w.get("produttore"), w.get("zona"), tipo] if x)
     paras = "".join(f"<p>{e(t)}</p>" for t in (w.get("testo") or []))
-    prem = ""
-    if show_premi and w.get("premi"):
-        prem = '<div class="r2-prem">Scelto tra i vini premiati dalle guide: ' + " · ".join(
-            _src(f'{x.get("guida")}: {x.get("premio")}', x.get("url")) for x in w["premi"]) + "</div>"
+    perche = (f'<div class="r2-perche"><span>Perché l\'ho scelto questa settimana</span>{e(w["perche"])}</div>' if w.get("perche") else "")
+    cant = f'<a class="r2-cant" href="{prefix}cantina.html">Tutti i vini del lunedì nella cantina →</a>'
     return (f'<section class="r2-wine"><div class="r2-kick">Il mio consiglio · L\'etichetta della settimana<span class="r2-pill">In trend</span></div>'
             f'<h2>{e(w.get("nome"))}</h2><div class="r2-pr">{e(pr)}</div>'
             + (f'<p class="r2-em">{e(w["frase"])}</p>' if w.get("frase") else "")
-            + paras + f'<div class="r2-sig">Il consiglio di <b>{AUTHOR}</b></div>{prem}</section>')
+            + paras + perche + f'<div class="r2-sig">Il consiglio di <b>{AUTHOR}</b> · {cant}</div></section>')
 
 
 def render_home(it, issues):
@@ -623,7 +621,7 @@ def render_home(it, issues):
     n_dati = sum(len(s.get("items") or []) for s in it.get("sections", []))
     h.append(f'<section class="r2-strip"><a href="{pid}#prove"><b>Le prove →</b><span>Tutti i {n_dati} dati della settimana, con fonte, periodo e link.</span></a>'
              '<a href="osservatorio-generazioni.html"><b>Osservatorio generazioni →</b><span>Gen Z, Millennial, Gen X e Boomer a tavola: solo dati italiani, aggiornato ogni lunedì.</span></a>'
-             '<a href="il-comportamento.html"><b>Il Comportamento →</b><span>Come leggo i numeri: le 5 leve che spiegano come cambia chi compra.</span></a></section>')
+             '<a href="cantina.html"><b>La cantina del lunedì →</b><span>Tutti i vini che ho consigliato, da scegliere per momento, tipo e regione.</span></a></section>')
     h.append("</section></div>")
     h.append('<div class="wrap"><section class="arch" id="archivio"><h2>Archivio</h2><ol>')
     for x in issues:
@@ -635,7 +633,7 @@ def render_home(it, issues):
 
 def issue_body(it, issues, prefix):
     body = render_issue(it, issues, prefix)
-    w = etichetta_html(it, show_premi=True)
+    w = etichetta_html(it, prefix=prefix)
     if w:
         anchor = '<div class="wrap"><section class="proofs" id="prove">'
         body = body.replace(anchor, f'<div class="wrap">{w}</div>\n' + anchor, 1)
@@ -689,6 +687,122 @@ def build_osservatorio(issues):
     return o.get("aggiornato") or it["date"]
 
 
+# ---------------------------------------------------------------------------
+# La cantina del lunedì (01/12/2026): storico dei vini consigliati ogni lunedì.
+# Generata da "etichetta" di tutti i numeri. Mai riferimenti alle guide.
+# ---------------------------------------------------------------------------
+REGIONI = {"VDA": ("Valle d'Aosta", 0, 1), "TAA": ("Trentino-Alto Adige", 0, 3), "FVG": ("Friuli Venezia Giulia", 0, 4),
+           "PIE": ("Piemonte", 1, 1), "LOM": ("Lombardia", 1, 2), "VEN": ("Veneto", 1, 3), "LIG": ("Liguria", 2, 1),
+           "EMR": ("Emilia-Romagna", 2, 2), "MAR": ("Marche", 2, 3), "TOS": ("Toscana", 3, 2), "UMB": ("Umbria", 3, 3),
+           "ABR": ("Abruzzo", 3, 4), "LAZ": ("Lazio", 4, 3), "MOL": ("Molise", 4, 4), "PUG": ("Puglia", 4, 5),
+           "SAR": ("Sardegna", 5, 1), "CAM": ("Campania", 5, 4), "BAS": ("Basilicata", 5, 5), "CAL": ("Calabria", 6, 5),
+           "SIC": ("Sicilia", 7, 4)}
+TIPO_COL = {"bollicina": "#c9a227", "bianco": "#7fa34a", "rosso": "#a72a35"}
+NEXT_TIPO = {"bollicina": "un bianco", "bianco": "un rosso", "rosso": "una bollicina"}
+CANTINA_CSS = """
+.ct-stats{display:flex;gap:28px;flex-wrap:wrap;margin:22px 0 0}.ct-stats div{border-top:2px solid var(--ink);padding-top:8px;min-width:90px}
+.ct-stats b{display:block;font-family:var(--f-brand);font-weight:800;font-size:34px;line-height:1}.ct-stats span{font-size:13px;color:var(--muted)}
+.ct-lay{display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px;margin:40px 0 56px;align-items:start}
+.ct-side{position:sticky;top:84px;display:grid;gap:22px}
+.ct-box{border:1px solid var(--line);border-radius:6px;padding:16px}
+.ct-box h4{margin:0 0 10px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ct-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ct-chip{font:inherit;font-size:13px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 11px;cursor:pointer;color:var(--ink)}
+.ct-chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.ct-pick{width:100%;font:inherit;font-weight:700;font-size:15px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:12px;cursor:pointer}
+.ct-map{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.ct-reg{aspect-ratio:1;border-radius:4px;background:var(--grey);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:#9a9a96}
+.ct-reg.on{background:var(--wine);color:#fff;cursor:pointer}.ct-reg b{font-family:var(--f-brand);font-size:14px;line-height:1}
+.ct-reg.sel{outline:2px solid var(--ink);outline-offset:1px}
+.ct-note{font-size:12px;color:var(--muted);margin:8px 0 0}
+.ct-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ct-card{border:1px solid var(--line);border-top:6px solid var(--tc);border-radius:6px;padding:20px;display:flex;flex-direction:column;background:#fff}
+.ct-card.hl{box-shadow:0 0 0 3px var(--red)}
+.ct-top{display:flex;justify-content:space-between;gap:10px;font-size:12px}
+.ct-tipo{font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tc)}.ct-date{color:var(--muted)}
+.ct-card h3{font-family:var(--f-brand);font-weight:800;font-size:24px;line-height:1.1;letter-spacing:-.02em;margin:12px 0 4px}
+.ct-pr{font-size:13px;color:var(--wine);font-weight:600}
+.ct-frase{font-family:var(--f-brand);font-weight:700;font-size:19px;line-height:1.35;margin:14px 0 10px}
+.ct-card details{font-size:15px;line-height:1.55}.ct-card summary{cursor:pointer;font-weight:600;font-size:14px}
+.ct-tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}.ct-tags span{font-size:12px;background:var(--grey);border-radius:999px;padding:4px 10px}
+.ct-why{margin-top:14px;font-size:13.5px;line-height:1.45;color:#3a3a37;border-left:3px solid var(--red);padding-left:10px}
+.ct-why span{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.ct-why em{display:block;font-style:normal;color:var(--muted);font-size:12px;margin-top:6px}
+.ct-ft{margin-top:auto;padding-top:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px}
+.ct-ft a{color:var(--ink);font-weight:600;text-decoration:none}.ct-try{display:flex;gap:6px;align-items:center;cursor:pointer}
+.ct-sig{font-size:13px;color:var(--muted);margin-top:10px}.ct-sig b{color:var(--ink)}
+.ct-empty{display:none;color:var(--muted)}
+.ct-next{border:1px dashed var(--line);border-radius:6px;padding:20px;display:flex;flex-direction:column;justify-content:center;color:var(--muted);font-size:14px}
+.ct-next b{font-family:var(--f-brand);font-size:20px;color:var(--ink)}
+@media (max-width:900px){.ct-lay{grid-template-columns:1fr}.ct-side{position:static}.ct-grid{grid-template-columns:1fr}}
+"""
+CANTINA_JS = """(function(){var f={tipo:null,m:null,reg:null};var cards=[].slice.call(document.querySelectorAll('.ct-card'));
+function apply(){var n=0;cards.forEach(function(c){var ok=(!f.tipo||c.dataset.tipo===f.tipo)&&(!f.m||c.dataset.m.split('|').indexOf(f.m)>=0)&&(!f.reg||c.dataset.reg===f.reg);c.style.display=ok?'':'none';if(ok)n++;});
+var em=document.getElementById('ct-empty');if(em)em.style.display=n?'none':'block';}
+document.querySelectorAll('.ct-chip').forEach(function(b){b.onclick=function(){var p=b.dataset.f.split(':'),k=p[0]==='m'?'m':'tipo',v=p.slice(1).join(':');
+var on=f[k]===v;document.querySelectorAll('.ct-chip[data-f^="'+p[0]+':"]').forEach(function(x){x.classList.remove('on')});f[k]=on?null:v;if(!on)b.classList.add('on');apply();};});
+document.querySelectorAll('.ct-reg.on').forEach(function(r){r.onclick=function(){var on=f.reg===r.dataset.reg;document.querySelectorAll('.ct-reg').forEach(function(x){x.classList.remove('sel')});f.reg=on?null:r.dataset.reg;if(!on)r.classList.add('sel');apply();};});
+var pk=document.getElementById('ct-pick');if(pk)pk.onclick=function(){var vis=cards.filter(function(c){return c.style.display!=='none'});if(!vis.length)return;var c=vis[Math.floor(Math.random()*vis.length)];
+cards.forEach(function(x){x.classList.remove('hl')});c.classList.add('hl');c.scrollIntoView({behavior:'smooth',block:'center'});};
+cards.forEach(function(c){var cb=c.querySelector('.ct-try input'),k='radar_prova_'+c.dataset.id;if(!cb)return;try{cb.checked=localStorage.getItem(k)==='1'}catch(e){}
+cb.onchange=function(){try{localStorage.setItem(k,cb.checked?'1':'0')}catch(e){}};});})();"""
+
+
+def build_cantina(issues):
+    wines = []
+    for it in issues:
+        w = it.get("etichetta")
+        if w and w.get("nome"):
+            wines.append((it, w))
+    if not wines:
+        return None
+    cnt = {k: sum(1 for _, w in wines if w.get("tipo") == k) for k in TIPO_VINO}
+    regs = {}
+    for _, w in wines:
+        if w.get("regione") in REGIONI:
+            regs.setdefault(w["regione"], []).append(w)
+    tiles = "".join(
+        f'<div class="ct-reg{" on" if k in regs else ""}" style="grid-row:{r + 1};grid-column:{c + 1}" title="{e(n)}" data-reg="{k}"><span>{k}</span>'
+        + (f"<b>{len(regs[k])}</b>" if k in regs else "") + "</div>" for k, (n, r, c) in REGIONI.items())
+    moments = sorted({m for _, w in wines for m in (w.get("momenti") or [])})
+    tchips = "".join(f'<button class="ct-chip" data-f="tipo:{k}">{v}</button>' for k, v in TIPO_VINO.items())
+    mchips = "".join(f'<button class="ct-chip" data-f="m:{e(m)}">{e(m)}</button>' for m in moments)
+    cards = []
+    for it, w in wines:
+        tipo = w.get("tipo", "")
+        reg = REGIONI.get(w.get("regione"), ("",))[0]
+        pr = " · ".join(x for x in [w.get("produttore"), w.get("zona"), reg] if x)
+        title = (it.get("comportamento") or {}).get("title") or ""
+        why = (f'<div class="ct-why"><span>Perché l\'ho scelto questa settimana</span>{e(w.get("perche"))}'
+               + (f"<em>Dal Radar: {e(title)}</em>" if title else "") + "</div>") if w.get("perche") else ""
+        cards.append(
+            f'<article class="ct-card" data-tipo="{e(tipo)}" data-m="{e("|".join(w.get("momenti") or []))}" data-reg="{e(w.get("regione", ""))}" data-id="{e(it["id"])}" style="--tc:{TIPO_COL.get(tipo, "var(--ink)")}">'
+            f'<div class="ct-top"><span class="ct-tipo">{e(TIPO_VINO.get(tipo, ""))}</span><span class="ct-date">Lunedì {e(fmt(it["date"]))} · N. {e(it["number"])}</span></div>'
+            f'<h3>{e(w.get("nome"))}</h3><div class="ct-pr">{e(pr)}</div>'
+            + (f'<p class="ct-frase">{e(w["frase"])}</p>' if w.get("frase") else "")
+            + '<details><summary>Leggi il racconto</summary>' + "".join(f"<p>{e(t)}</p>" for t in (w.get("testo") or [])) + "</details>"
+            + '<div class="ct-tags">' + "".join(f"<span>{e(m)}</span>" for m in (w.get("momenti") or [])) + "</div>"
+            + why
+            + f'<div class="ct-ft"><label class="ct-try"><input type="checkbox"> Da provare</label><a href="numeri/{e(it["id"])}.html">Il numero di quella settimana →</a></div>'
+            f'<div class="ct-sig">Il consiglio di <b>{AUTHOR}</b></div></article>')
+    nxt = NEXT_TIPO.get(wines[0][1].get("tipo"), "un nuovo vino")
+    cards.append(f'<div class="ct-next"><b>Lunedì prossimo</b>Il prossimo vino in trend: {nxt}.</div>')
+    bar = f"N. {issues[0]['number']} · {issues[0]['window']}"
+    body = f"""<style>{CANTINA_CSS}</style><div class="wrap"><section class="r2-oh"><div class="r2-kick">Il mio consiglio · tutti i vini del lunedì</div><h1>La cantina del lunedì</h1>
+<p>Ogni lunedì scelgo un vino che racconta come stiamo cambiando a tavola. Nasce dalle mie ricerche sui consumi della settimana e da quello che vedo cambiare nelle abitudini delle persone: è il vino giusto per il momento che stiamo vivendo. Qui li trovi tutti, settimana dopo settimana.</p>
+<div class="ct-stats"><div><b>{len(wines)}</b><span>vini consigliati</span></div><div><b>{cnt.get("bollicina", 0)}</b><span>bollicine</span></div><div><b>{cnt.get("bianco", 0)}</b><span>bianchi</span></div><div><b>{cnt.get("rosso", 0)}</b><span>rossi</span></div><div><b>{len(regs)}</b><span>regioni</span></div></div></section>
+<div class="ct-lay"><aside class="ct-side"><button class="ct-pick" id="ct-pick" type="button">Non so cosa bere: scegli tu ↻</button>
+<div class="ct-box"><h4>Che vino cerchi</h4><div class="ct-chips">{tchips}</div></div>
+<div class="ct-box"><h4>Per quale momento</h4><div class="ct-chips">{mchips}</div></div>
+<div class="ct-box"><h4>La mappa della cantina</h4><div class="ct-map">{tiles}</div><p class="ct-note">Tocca una regione colorata per vedere i suoi vini. La mappa si riempie ogni lunedì.</p></div></aside>
+<section><div class="ct-grid">{"".join(cards)}</div><p class="ct-empty" id="ct-empty">Nessun vino per questa scelta, per ora. Torna lunedì.</p></section></div></div>
+<script>{CANTINA_JS}</script>"""
+    ttl = "La cantina del lunedì — i vini da bere in trend scelti da Emiliano De Venuti · Radar"
+    dsc = "Ogni lunedì un vino in trend, scelto e raccontato da Emiliano De Venuti: tutti i consigli da scegliere per momento, tipo e regione."
+    write("cantina.html", page(ttl, dsc, SITE + "/cantina.html", "", body, "cantina", None, "website", bar))
+    return wines[0][0]["date"]
+
+
 def main():
     issues = json.load(open(os.path.join(ROOT, "data", "issues.json"), encoding="utf-8"))
     issues.sort(key=lambda i: (i.get("date", ""), i.get("number", 0)), reverse=True)
@@ -715,6 +829,7 @@ def main():
     letture = build_static_pages(issues)
     write("assets/radar2.css", RADAR2_CSS)
     has_oss = build_osservatorio(issues)
+    has_cant = build_cantina(issues)
     for pth in ("chi-sono.html", "privacy.html", "404.html"):
         fix_nav(pth)
     inject_head("chi-sono.html", "Chi sono — Emiliano De Venuti · Radar Vino Cibo Olio",
@@ -726,6 +841,8 @@ def main():
 
     urls = [(SITE + "/", issues[0]["date"] if issues else None, "1.0")]
     urls += [(f"{SITE}/numeri/{x['id']}.html", x["date"], "0.8") for x in issues]
+    if has_cant:
+        urls.append((SITE + "/cantina.html", has_cant, "0.9"))
     if has_oss:
         urls.append((SITE + "/osservatorio-generazioni.html", has_oss, "0.9"))
     urls += [(SITE + "/il-comportamento.html", None, "0.9"), (SITE + "/letture/index.html", letture[0]["date"] if letture else None, "0.7")]
