@@ -1158,7 +1158,7 @@
       "url": "https://winenews.it/it/vinitaly-2026-i-consumatori-di-vino-crescono-grazie-ai-giovani-che-amano-i-rossi-ma-bevono-meno_585935/"
      },
      {
-      "source": "Osservatorio UIV per il Consorzio del Brunello, Italia e USA, via I Grandi Vini, 20/11/2026",
+      "source": "Osservatorio UIV per il Consorzio del Brunello, Italia, via I Grandi Vini, 20/11/2026",
       "url": "https://www.igrandivini.com/news/brunello-montalcino-2026-vendite-millennials/"
      }
     ],
@@ -1176,7 +1176,7 @@
        {
         "k": "Va al ristorante tradizionale ogni giorno",
         "v": "13%",
-        "info": "Italia; media europea 5%. Il 17% non ci è mai andato."
+        "info": "Italia. Il 17% non ci è mai andato."
        },
        {
         "k": "Usa il delivery ogni giorno",
@@ -1192,68 +1192,28 @@
         "k": "Scontrino fuori casa (giovani)",
         "v": "18 €",
         "info": "Contro 10 € di media; la fonte dice «giovani» senza fascia d'età."
-       },
-       {
-        "k": "Quota di spesa nei format di marca",
-        "v": "35%",
-        "info": "Europa, 5 mercati; valore unico Gen Z e Millennial (mercato: 29%)."
-       },
-       {
-        "k": "Visite rispetto al peso in popolazione",
-        "v": "+39%",
-        "info": "Europa, 5 mercati: è il 16% della popolazione ma fa il 39% di visite in più del previsto."
        }
       ]
      },
      {
       "gen": "Millennial",
-      "take": "Usa tutti i canali insieme e trasforma il pasto da solo in un momento per sé.",
+      "take": "Usa tutti i canali insieme: ristorante, fast food, pub e delivery.",
       "rows": [
        {
         "k": "Frequenta più canali insieme",
         "v": "sì",
         "info": "Ristoranti, fast food, pub/café e delivery, abitualmente (Italia)."
-       },
-       {
-        "k": "Spesa quando mangia da solo",
-        "v": "+70%",
-        "info": "Circa il 70% in più rispetto allo stesso pasto in compagnia (Europa)."
-       },
-       {
-        "k": "Quota di spesa nei format di marca",
-        "v": "35%",
-        "info": "Europa, 5 mercati; valore unico Gen Z e Millennial (mercato: 29%)."
        }
       ]
      },
      {
       "gen": "Gen X",
-      "take": "Sceglie per l'offerta e la praticità, più che per il prezzo.",
+      "take": "Le fonti italiane non pubblicano ancora dati sul fuori casa della Gen X: li aggiungiamo appena escono.",
       "rows": [
        {
-        "k": "Sceglie il locale per l'offerta",
-        "v": "35%",
-        "info": "Primo criterio di scelta del ristorante (Europa, 5 mercati)."
-       },
-       {
-        "k": "Sceglie per la praticità",
-        "v": "33%",
-        "info": "Secondo criterio di scelta del ristorante."
-       },
-       {
-        "k": "Sceglie per il prezzo",
-        "v": "27%",
-        "info": "Il prezzo arriva solo terzo tra i criteri."
-       },
-       {
-        "k": "Preoccupato per il costo della vita",
-        "v": "69%",
-        "info": "Quota di Gen X che si dichiara preoccupata (Europa, 5 mercati)."
-       },
-       {
-        "k": "Quota di spesa nei format di marca",
-        "v": "24%",
-        "info": "Europa, 5 mercati; mercato totale 29%."
+        "k": "Dati italiani sul fuori casa",
+        "v": "n.d.",
+        "info": "Dato non pubblicato dalle fonti italiane."
        }
       ]
      },
@@ -1270,16 +1230,6 @@
         "k": "Preferisce fare a meno del delivery",
         "v": "oltre la metà",
         "info": "Oltre la metà dei Boomer preferisce farne a meno, Italia."
-       },
-       {
-        "k": "Quota di spesa nei format di marca",
-        "v": "16%",
-        "info": "Europa, 5 mercati; mercato totale 29%."
-       },
-       {
-        "k": "Visite rispetto al peso in popolazione",
-        "v": "indice 60",
-        "info": "Europa, 5 mercati; 100 = visite in linea con il peso in popolazione (29%)."
        }
       ]
      }
@@ -1288,10 +1238,6 @@
      {
       "source": "Rapporto Ristorazione FIPE–Bain & Company, Italia, 27/05/2026",
       "url": "https://www.bain.com/it/about-bain/media-center/press-releases/italy/2023222/Ristorazione-gen-z-sul-podio-della-spesa-in-europa-ma-attesa-contrazione-dei-consumi/"
-     },
-     {
-      "source": "Circana, 5 mercati europei (Italia inclusa), via Italian Food News, 09/10/2026",
-      "url": "https://www.italianfoodnews.it/2026/10/09/ristorazione-in-europa-i-giovani-cambiano-le-regole-del-mercato/"
      },
      {
       "source": "FIPE, Rapporto Ristorazione 2026 (dati 2025)",
@@ -1303,7 +1249,7 @@
      }
     ],
     "updated": "2026-11-23",
-    "note": "Italia: FIPE-Bain e UIV-Vinitaly. Europa: Circana su Italia, Spagna, Francia, Germania e Regno Unito. Le fonti non dichiarano campione, periodo dei dati per generazione e anni di nascita."
+    "note": "Italia: FIPE-Bain e UIV-Vinitaly. Le fonti non dichiarano campione, periodo dei dati per generazione e anni di nascita."
    }
   },
   "lettura": {
@@ -1431,13 +1377,6 @@
       "why": "Nei nuovi mercati il vino italiano guadagna spazio.",
       "source": "Nomisma Wine Monitor via Tenute Agricole 24, 19/11/2026 (fonte secondaria)",
       "url": "https://www.tenuteagricole24.it/trend-del-vino-in-italia-settimana-dal-16-al-20-novembre-2026/"
-     },
-     {
-      "num": "+15%",
-      "text": "Brunello 2026 (stime): Canada +15%, USA −8% e Germania −8% in valore; Italia −1,2%.",
-      "why": "Il Brunello cresce in Canada e rallenta negli Stati Uniti.",
-      "source": "Osservatorio UIV via I Grandi Vini, 20/11/2026",
-      "url": "https://www.igrandivini.com/news/brunello-montalcino-2026-vendite-millennials/"
      }
     ]
    },
@@ -1454,13 +1393,6 @@
       "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/"
      },
      {
-      "num": "53%",
-      "text": "Negli USA il 53% di chi beve Brunello ha tra 25 e 44 anni, contro il 38% del pubblico dei vini rossi.",
-      "why": "Anche in America il Brunello parla ai più giovani.",
-      "source": "Osservatorio UIV via Montalcino News, 20/11/2026",
-      "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/"
-     },
-     {
       "num": "47%",
       "text": "Tra le italiane under 34 che conoscono il Brunello, il 47% lo compra; tra gli uomini della stessa età il 22%.",
       "why": "Le giovani donne passano più spesso dalla conoscenza all'acquisto.",
@@ -1470,7 +1402,386 @@
     ],
     "interpretation": "I Millennial portano i grandi rossi fuori dal recinto degli intenditori: il Brunello pesa tra loro molto più che nel pubblico medio del vino. La Gen Z resta il cliente più assiduo del fuori casa, mentre Gen X e Boomer scelgono per offerta e tradizione: chi serve vino ha davanti pubblici diversi, tutti raggiungibili con proposte chiare."
    }
-  ]
+  ],
+  "segnali": [
+   {
+    "key": "vino",
+    "label": "Vino",
+    "trend": "giu",
+    "num": "41,0 mln hl",
+    "sotto": "produzione Italia 2026 · −7,6% · minimo dal 2015",
+    "titolo": "Vendemmia corta, valore più alto",
+    "frase": "Si produce meno vino in Italia e nel mondo. Meno bottiglie lasciano più spazio per far pagare la qualità.",
+    "fonte": "OIV, prima stima · 22/11",
+    "url": "https://www.inumeridelvino.it/2026/11/la-produzione-di-vino-nel-mondo-2026-prima-stima-oiv.html",
+    "sezione": "vino"
+   },
+   {
+    "key": "export",
+    "label": "Export",
+    "trend": "su",
+    "num": "+5,9%",
+    "sotto": "vino italiano in 13 mercati emergenti · 1° sem. 2026",
+    "titolo": "I nuovi mercati scelgono l'Italia",
+    "frase": "Lì l'import di vino cala del 3,7%, ma quello italiano cresce: è dove conviene puntare.",
+    "fonte": "Nomisma Wine Monitor · 19/11",
+    "url": "https://www.tenuteagricole24.it/trend-del-vino-in-italia-settimana-dal-16-al-20-novembre-2026/",
+    "sezione": "export"
+   },
+   {
+    "key": "fuoricasa",
+    "label": "Fuori casa",
+    "trend": "stabile",
+    "num": "58 mld €",
+    "sotto": "spesa gen-set 2026 · +1% · visite −0,7%",
+    "titolo": "Si esce meno, si spende meglio",
+    "frase": "Le visite calano di poco, lo scontrino medio sale dell'1,7%: ogni uscita oggi è una scelta.",
+    "fonte": "Circana · 20/11",
+    "url": "https://winenews.it/it/il-fuori-casa-nei-primi-9-mesi-2026-ha-generato-58-miliardi-di-euro-spumanti-in-crescita-7_608298/",
+    "sezione": "cibo"
+   },
+   {
+    "key": "trend",
+    "label": "Trend · bollicine",
+    "trend": "su",
+    "num": "+7%",
+    "sotto": "spumanti fuori casa · gen-set 2026",
+    "titolo": "La festa si beve leggera",
+    "frase": "Gli alcolici nel complesso calano del 6,5%, le bollicine crescono: vincono leggerezza e brindisi.",
+    "fonte": "Circana · 20/11",
+    "url": "https://winenews.it/it/il-fuori-casa-nei-primi-9-mesi-2026-ha-generato-58-miliardi-di-euro-spumanti-in-crescita-7_608298/",
+    "sezione": "vino"
+   },
+   {
+    "key": "spesa",
+    "label": "Spesa",
+    "trend": "su",
+    "num": "+2,3%",
+    "sotto": "carrello della spesa · ottobre · freschi +7,5%",
+    "titolo": "Il fresco pesa sullo scontrino",
+    "frase": "La spesa costa di più, soprattutto gli alimentari freschi: si compra con più attenzione.",
+    "fonte": "Istat · 17/11",
+    "url": "https://tg24.sky.it/economia/2026/11/17/inflazione-ottobre-2026-istat",
+    "sezione": "cibo"
+   },
+   {
+    "key": "olio",
+    "label": "Olio",
+    "trend": "giu",
+    "num": "4,30–4,90 €/kg",
+    "sotto": "extravergine all'origine · 3° trim. · era ~8 €",
+    "titolo": "L'extravergine torna per tutti",
+    "frase": "All'origine costa molto meno di un anno fa: il momento giusto per riportarlo in tavola ogni giorno.",
+    "fonte": "Certified Origins · 12/11",
+    "url": "https://www.mark-up.it/olio-extravergine-prezzi-in-calo-e-produzione-sotto-pressione/",
+    "sezione": "olio"
+   },
+   {
+    "key": "turismo",
+    "label": "Turismo del gusto",
+    "trend": "su",
+    "num": "quasi 1 su 2",
+    "sotto": "visitatori del gusto che comprano dai produttori",
+    "titolo": "Il valore resta in cantina",
+    "frase": "Chi viaggia per il gusto porta acquisti direttamente in azienda: il territorio incassa.",
+    "fonte": "Isnart-Unioncamere · 19/11",
+    "url": "https://www.italpress.com/turismo-enogastronomico-cresce-lattrattivita-dellitalia/",
+    "sezione": "turismo"
+   },
+   {
+    "key": "generazioni",
+    "label": "Generazioni",
+    "trend": "su",
+    "num": "35%",
+    "sotto": "Millennial tra chi beve Brunello · nel vino sono 21%",
+    "titolo": "I 30-45enni scoprono i grandi rossi",
+    "frase": "Pesano sul Brunello più che sul vino in generale: vanno raccontati semplici, al calice.",
+    "fonte": "Osservatorio UIV · 20/11",
+    "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/",
+    "sezione": "generazioni"
+   }
+  ],
+  "numeri_racconto": [
+   {
+    "tema": "Vino",
+    "num": "81 €",
+    "testo": "il prezzo medio stimato di una bottiglia di Brunello al consumo nel 2026. In Italia 74 €.",
+    "fonte": "Osservatorio UIV · 20/11",
+    "url": "https://www.igrandivini.com/news/brunello-montalcino-2026-vendite-millennials/"
+   },
+   {
+    "tema": "Turismo del gusto",
+    "num": "115 €",
+    "testo": "quanto spende al giorno chi viaggia per mangiare e bere bene.",
+    "fonte": "Isnart-Unioncamere · 19/11",
+    "url": "https://www.italpress.com/turismo-enogastronomico-cresce-lattrattivita-dellitalia/"
+   },
+   {
+    "tema": "Giovani",
+    "num": "18 €",
+    "testo": "lo scontrino dei giovani fuori casa, contro 10 € di media.",
+    "fonte": "Osservatorio UIV-Vinitaly · 26/03",
+    "url": "https://winenews.it/it/vinitaly-2026-i-consumatori-di-vino-crescono-grazie-ai-giovani-che-amano-i-rossi-ma-bevono-meno_585935/"
+   }
+  ],
+  "etichetta": {
+   "tipo": "bollicina",
+   "nome": "Franciacorta Non Dosato 33 Riserva 2018",
+   "produttore": "Ferghettina",
+   "zona": "Franciacorta",
+   "frase": "È il vino delle buone notizie arrivate senza preavviso.",
+   "testo": [
+    "Profuma di frutta matura e di scorza d'agrume candita, come la cucina di casa quando qualcuno ha appena sfornato qualcosa di buono. Il sorso è asciutto, preciso, senza zucchero a coprire: ti lascia la bocca pulita e la voglia di parlare.",
+    "Non aspettare un brindisi importante. Stappalo un martedì sera, con due amici e quello che c'è in frigo: è lì che ti accorgi di quanto può essere speciale una giornata normale."
+   ],
+   "regione": "LOM",
+   "momenti": [
+    "Una sera qualunque",
+    "Con gli amici",
+    "Da festeggiare"
+   ],
+   "perche": "Si esce meno, ma quando si esce si cerca qualcosa che sappia di festa. Questa è la bollicina che fa valere ogni brindisi, anche quello di un martedì."
+  },
+  "lettura_breve": [
+   "Gli italiani escono un po' meno ma, quando escono, spendono qualcosa in più e scelgono qualcosa di leggero, da condividere, che sappia di festa. Con la spesa che costa di più, ogni uscita deve valere.",
+   "Per ristoranti, bar ed enoteche la strada è chiara: più bollicine al calice, un aperitivo curato, un conto che si capisce al primo sguardo."
+  ],
+  "osservatorio": {
+   "aggiornato": "2026-11-23",
+   "titolo": "Le generazioni a tavola",
+   "sottotitolo": "Come mangiano, bevono ed escono Gen Z, Millennial, Gen X e Boomer in Italia. Ogni lunedì un dato nuovo, sempre con la fonte.",
+   "sorpresa": {
+    "titolo": "Chi vuole bere meno? I Boomer, non i giovani.",
+    "testo": [
+     "Bere con misura non è una moda della Gen Z: è una scelta che attraversa tutte le età, e i più convinti sono proprio i più grandi.",
+     "Per chi produce e chi serve è una buona notizia: il pubblico chiede qualità e occasioni giuste, non quantità. Meno quantità, più valore nel bicchiere."
+    ],
+    "misura": "Quota che prevede di bere meno alcol nei prossimi 12-18 mesi · Italia",
+    "fonte": "Rapporto Coop 2026, via Vinetur, 10/09/2026",
+    "url": "https://www.vinetur.com/it/20260910106931/italian-supermarket-wine-sales-fell-97-from-2019-to-2026-coop-says.html",
+    "barre": [
+     {
+      "gen": "Boomer",
+      "v": 47,
+      "label": "47%"
+     },
+     {
+      "gen": "Gen X",
+      "v": 44,
+      "label": "44%"
+     },
+     {
+      "gen": "Gen Z",
+      "v": 42,
+      "label": "42%"
+     },
+     {
+      "gen": "Millennial",
+      "v": 33,
+      "label": "33%"
+     }
+    ]
+   },
+   "carte": [
+    {
+     "gen": "Gen Z",
+     "take": "Esce più di tutti e sceglie il vino per il gusto: il fuori casa è la sua socialità.",
+     "righe": [
+      {
+       "k": "Vuole bere meno",
+       "v": "42%"
+      },
+      {
+       "k": "Vino irrinunciabile fuori casa",
+       "v": "97%"
+      },
+      {
+       "k": "Ristorante, luogo preferito per il vino",
+       "v": "86%"
+      },
+      {
+       "k": "Sceglie il vino anche per stile",
+       "v": "43%"
+      },
+      {
+       "k": "Spesa fuori casa alta o molto alta",
+       "v": "41%"
+      }
+     ],
+     "segno": "4 su 10 comprerebbero il vino in lattina."
+    },
+    {
+     "gen": "Millennial",
+     "take": "Il vino è il compagno delle uscite, e ora scopre i grandi rossi.",
+     "righe": [
+      {
+       "k": "Vuole bere meno",
+       "v": "33%"
+      },
+      {
+       "k": "Vino irrinunciabile fuori casa",
+       "v": "87%"
+      },
+      {
+       "k": "Ristorante, luogo preferito per il vino",
+       "v": "76%"
+      },
+      {
+       "k": "Sceglie il vino anche per stile",
+       "v": "n.d."
+      },
+      {
+       "k": "Spesa fuori casa alta o molto alta",
+       "v": "n.d."
+      }
+     ],
+     "segno": "È il 35% di chi beve Brunello, contro il 21% del pubblico del vino."
+    },
+    {
+     "gen": "Gen X",
+     "take": "Fedele ai classici: il Prosecco resta il suo vino preferito.",
+     "righe": [
+      {
+       "k": "Vuole bere meno",
+       "v": "44%"
+      },
+      {
+       "k": "Vino irrinunciabile fuori casa",
+       "v": "n.d."
+      },
+      {
+       "k": "Ristorante, luogo preferito per il vino",
+       "v": "~60%"
+      },
+      {
+       "k": "Sceglie il vino anche per stile",
+       "v": "n.d."
+      },
+      {
+       "k": "Spesa fuori casa alta o molto alta",
+       "v": "n.d."
+      }
+     ],
+     "segno": "Il Prosecco è il suo vino preferito, come per Millennial e Boomer."
+    },
+    {
+     "gen": "Boomer",
+     "take": "Il vino resta il compagno della tavola, e il cibo non si spreca.",
+     "righe": [
+      {
+       "k": "Vuole bere meno",
+       "v": "47%"
+      },
+      {
+       "k": "Vino irrinunciabile fuori casa",
+       "v": "64%"
+      },
+      {
+       "k": "Ristorante, luogo preferito per il vino",
+       "v": "~60%"
+      },
+      {
+       "k": "Sceglie il vino anche per stile",
+       "v": "7%"
+      },
+      {
+       "k": "Spesa fuori casa alta o molto alta",
+       "v": "26%"
+      }
+     ],
+     "segno": "Il 70% sceglie il vino per abbinarlo al cibo."
+    }
+   ],
+   "confronto": {
+    "tema": "lo spreco a tavola",
+    "titolo": "I Boomer sprecano meno della metà",
+    "lati": [
+     {
+      "gen": "Boomer",
+      "num": "352 g",
+      "testo": "cibo sprecato a settimana in famiglia. Il 96% presta molta attenzione allo spreco."
+     },
+     {
+      "gen": "Gen Z",
+      "num": "799 g",
+      "testo": "cibo sprecato a settimana. Ma il 49% congela gli avanzi: l'abitudine sta arrivando."
+     }
+    ],
+    "lettura": "Chi è cresciuto senza superfluo insegna il valore del cibo, e i più giovani stanno imparando. Per ristoranti e negozi è un messaggio chiaro: porzioni giuste, contenitori per portare a casa, ricette con gli avanzi. Sono servizi che fidelizzano.",
+    "fonte": "Osservatorio Waste Watcher International, «Il caso Italia 2026», via Sky TG24, 03/02/2026",
+    "url": "https://tg24.sky.it/economia/2026/02/03/spreco-alimentare-italia-dati"
+   },
+   "temi": [
+    {
+     "attivo": true,
+     "stato": "In corso · novembre",
+     "titolo": "Bere meno, bere meglio",
+     "num": "42%",
+     "testo": "degli italiani pensa di bere meno alcol nei prossimi 12-18 mesi. I più convinti sono i Boomer."
+    },
+    {
+     "stato": "Prossimo · dicembre",
+     "titolo": "Bollicine contro vini fermi",
+     "num": "+20,9%",
+     "testo": "spumanti e Champagne al supermercato dal 2019 al 2026, mentre il vino nel complesso fa −9,7% in volume."
+    },
+    {
+     "stato": "In arrivo",
+     "titolo": "Gli over 50 che spendono",
+     "num": "67,7%",
+     "testo": "dei consumi delle famiglie italiane viene dagli over 50. Entro il 2035 oltre il 70%."
+    },
+    {
+     "stato": "In arrivo",
+     "titolo": "I giovani tornano al vino",
+     "num": "47%",
+     "testo": "dei 18-24enni beve vino: nel 2011 erano il 39%."
+    },
+    {
+     "stato": "In arrivo",
+     "titolo": "Le giovani donne e i grandi rossi",
+     "num": "47%",
+     "testo": "delle under 34 che conoscono il Brunello lo compra. Tra gli uomini della stessa età il 22%."
+    },
+    {
+     "stato": "In arrivo",
+     "titolo": "Lo spreco a tavola",
+     "num": "352 g",
+     "testo": "di cibo sprecato a settimana nelle famiglie dei Boomer, contro 799 g della Gen Z."
+    }
+   ],
+   "metodo": "Solo dati riferiti all'Italia. Il Rapporto Coop non pubblica le fasce d'età usate per le generazioni; per l'Osservatorio UIV-Vinitaly la Gen Z è «under 28» e i Millennial hanno 29–44 anni. Il valore ~60% del ristorante vale per Gen X e Boomer insieme. Le fonti non dichiarano base e campione delle percentuali, salvo dove indicato.",
+   "fonti": [
+    {
+     "source": "Rapporto Coop 2026, via Vinetur, 10/09/2026 — intenzione di bere meno; vino e spumanti in GDO 2019-2026",
+     "url": "https://www.vinetur.com/it/20260910106931/italian-supermarket-wine-sales-fell-97-from-2019-to-2026-coop-says.html"
+    },
+    {
+     "source": "Osservatorio UIV-Vinitaly su base Istat e IWSR, via AGI, 26/03/2026 — vino fuori casa, ristorante, stile, 18-24enni",
+     "url": "https://www.agi.it/economia/news/2026-03-26/vino-consumi-italia-36315914/"
+    },
+    {
+     "source": "Osservatorio UIV-Vinitaly, via WineNews, 26/03/2026 — lattina, abbinamento, Prosecco",
+     "url": "https://winenews.it/it/vinitaly-2026-i-consumatori-di-vino-crescono-grazie-ai-giovani-che-amano-i-rossi-ma-bevono-meno_585935/"
+    },
+    {
+     "source": "Rapporto Ristorazione FIPE–Bain & Company, 27/05/2026 — spesa fuori casa alta o molto alta",
+     "url": "https://www.bain.com/it/about-bain/media-center/press-releases/italy/2023222/Ristorazione-gen-z-sul-podio-della-spesa-in-europa-ma-attesa-contrazione-dei-consumi/"
+    },
+    {
+     "source": "Osservatorio UIV per il Consorzio del Brunello, via Montalcino News, 20/11/2026 — Millennial e giovani donne",
+     "url": "https://www.montalcinonews.com/2026/11/benvenuto-brunello-i-millennials-guidano-i-consumi-del-brunello-in-usa-e-in-italia/"
+    },
+    {
+     "source": "Rome Business School su dati Istat, via QN, 13/01/2026 — consumi degli over 50",
+     "url": "https://www.quotidiano.net/economia/silver-economy-gli-over-50-generano-il-67-7-dei-consumi-in-italia-4afaa2a1"
+    },
+    {
+     "source": "Waste Watcher International, «Il caso Italia 2026», via Sky TG24, 03/02/2026 — spreco per generazione",
+     "url": "https://tg24.sky.it/economia/2026/02/03/spreco-alimentare-italia-dati"
+    }
+   ]
+  }
  },
  {
   "id": "n-2026-11-16",
