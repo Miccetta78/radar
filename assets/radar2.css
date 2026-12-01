@@ -21,7 +21,8 @@
 .r2-wine p{font-size:18px;line-height:1.6;margin:0 0 14px;max-width:68ch}
 .r2-wine p.r2-em{font-family:var(--f-brand);font-weight:700;font-size:21px;line-height:1.35}
 .r2-wine .r2-sig{font-size:14px;color:var(--muted)}.r2-wine .r2-sig b{color:var(--ink)}
-.r2-wine .r2-prem{font-size:13px;color:var(--muted);margin-top:12px}.r2-wine .r2-prem a{color:inherit}
+.r2-perche{margin:4px 0 14px;font-size:15px;line-height:1.5;border-left:3px solid var(--red);padding-left:12px;max-width:68ch}.r2-perche span{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:2px}
+.r2-cant{color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap}
 .r2-h{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:56px 0 16px;flex-wrap:wrap}
 .r2-h h2{font-family:var(--f-brand);font-weight:800;font-size:clamp(26px,3vw,36px);letter-spacing:-.02em;line-height:1.08;margin:6px 0 0}
 .r2-leg{font-size:13px;color:var(--muted)}
